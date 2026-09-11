@@ -4,8 +4,8 @@ import SideBarManager from "@/components/site/Manager/SideBar";
 import { SIDEBAR_AFF } from "@/commons/constant";
 import { useState } from "react";
 import { ChevronRight } from "lucide-react";
-
-export default function AffiliateLayout({ children }: { children: React.ReactNode }) {
+import { LangKey } from "@/types";
+export default async function AffiliateLayout({ children }: { children: React.ReactNode }) {
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 

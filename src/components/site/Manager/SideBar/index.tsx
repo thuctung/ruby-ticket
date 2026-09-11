@@ -1,8 +1,9 @@
 import Link from "next/link";
 
-import { MenuMgtType } from "@/types";
+import { LangKey, MenuMgtType } from "@/types";
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useParams } from "next/navigation";
 
 interface SidebarProps {
   collapsed: boolean;
@@ -19,6 +20,9 @@ export default function SideBarManager({
   onCloseMobile,
   menuList,
 }: SidebarProps) {
+  const params = useParams();
+  const locale = params.locale as LangKey;
+
   return (
     <>
       {/* Mobile overlay */}
@@ -54,7 +58,7 @@ export default function SideBarManager({
         <nav className="mt-1 flex flex-col gap-1">
           {menuList.map((menu, idx) => (
             <Link
-              href={menu.link}
+              href={`/${locale}/${menu.link}`}
               key={idx}
               className={[
                 "group flex cursor-pointer items-center gap-3 overflow-hidden whitespace-nowrap rounded-xl px-3 py-2.5 text-[14.5px] font-semibold transition-colors",
