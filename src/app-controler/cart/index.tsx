@@ -45,7 +45,12 @@ import { ClientOrderItem, CustomerOrderType } from "../checkout-client/type";
 
 import BankTransferQR from "../affi/topup/components/qrToBank";
 import { paymentMomo, paymentOnePay } from "./apis";
-import { getTicketForCustomer, PRODUCT_SELECTED_LOCALE, sendMailTicketInSystem } from "./helper";
+import {
+  CURRENT_ORDER_DATA,
+  getTicketForCustomer,
+  PRODUCT_SELECTED_LOCALE,
+  sendMailTicketInSystem,
+} from "./helper";
 
 const initOrderData = {
   dateUse: "",
@@ -229,14 +234,31 @@ export default function CartController() {
     const orderID = await customerCreateOrderTicket(dataSubmit);
 
     if (orderID) {
+      const orderData = {
+        orderCode: dataOrderSunWorld.orderCode,
+        products,
+        orderId: orderID,
+        dateUse: formData.date_use,
+        siteCode: formData.site_code,
+        formData,
+        thirdPartyNum,
+        in_system,
+        paymentCode,
+        siteName: site_name,
+      };
+      if (payment === "momo" || payment === "card") {
+        if (!in_system) {
+          localStorage.setItem(PRODUCT_SELECTED_LOCALE, JSON.stringify(products));
+        }
+        localStorage.setItem(CURRENT_ORDER_DATA, JSON.stringify(orderData));
+      }
+
       switch (payment) {
         case "momo": {
-          localStorage.setItem(PRODUCT_SELECTED_LOCALE, JSON.stringify(products));
           handlePayMomo(orderCode);
           break;
         }
         case "card": {
-          localStorage.setItem(PRODUCT_SELECTED_LOCALE, JSON.stringify(products));
           handleOnePay(orderCode, paymentCode);
           break;
         }
@@ -248,18 +270,7 @@ export default function CartController() {
             amount: totalPayment,
           });
           setOpenQR(true);
-          setCurrentOrderData({
-            orderCode: dataOrderSunWorld.orderCode,
-            products,
-            orderId: orderID,
-            dateUse: formData.date_use,
-            siteCode: formData.site_code,
-            formData,
-            thirdPartyNum,
-            in_system,
-            paymentCode,
-            siteName: site_name,
-          });
+          setCurrentOrderData(orderData);
         }
       }
 
