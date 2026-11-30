@@ -34,7 +34,7 @@ import { AlertCircle } from "lucide-react";
 import ProductCard from "./components/ProductCard";
 import SummaryCustomer from "./components/SumaryCustomer";
 import { get } from "lodash";
-import { getListAgentPriceDefaultBySite, getListCategory } from "./apis";
+import { getListAgentPriceDefaultBySite, getListCategory, getProductAndDesc } from "./apis";
 import { mapAgentPriceByProductCode } from "./contants";
 
 export default function BuyTicketController() {
@@ -108,7 +108,7 @@ export default function BuyTicketController() {
 
     let data: any = [];
     if (currentSite && currentSite.company_code === "SUNWORLD") {
-      data = await getProductBySiteSun(
+      data = await getProductAndDesc(
         code,
         dayjs(formData.date_use, BASIC_DATE_FORMAT).format(SERVER_DATE_FORMAT)
       );

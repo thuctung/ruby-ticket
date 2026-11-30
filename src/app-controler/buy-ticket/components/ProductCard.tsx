@@ -23,7 +23,7 @@ import {
   TramFront,
 } from "lucide-react";
 
-import ImageWithFallback from "@/components/ui/ImageFallback";
+import { isDescriptionEmpty } from "@/lib/description";
 
 const FEATURE_ICONS = {
   garden: Flower2,
@@ -72,13 +72,7 @@ export default function ProductCard({ product, quantity, lisCategory }: Props) {
     product.publicPrice && product.pinalPrice && product.publicPrice > product.pinalPrice;
   const bgImage = "/bana/cauvang.webp";
 
-  // Bỏ thẻ HTML và &nbsp; để tránh trường hợp description chỉ chứa "<p></p>"
-  const hasDescription =
-    !!product.description &&
-    product.description
-      .replace(/<[^>]*>/g, "")
-      .replace(/&nbsp;/g, " ")
-      .trim().length > 0;
+  const hasDescription = !isDescriptionEmpty(product.description);
 
   return (
     <>

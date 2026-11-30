@@ -155,7 +155,7 @@ export default function GetTicketForm({
         productCode: item.code,
         siteCode: siteCode,
         quantity: quantities[item.code],
-        usageDate: item?.pricePolicy?.usageDate || "",
+        usageDate: dayjs(formData.date_use, BASIC_DATE_FORMAT).format(SERVER_DATE_FORMAT) || "",
         usageDateTo: item?.pricePolicy?.validDateTo || "",
         performanceId: item?.performances?.[0]?.performanceId || "",
         productsName: item.name,

@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import { Clock3, Info, Soup, X } from "lucide-react";
 import { ProductBanaType } from "@/types/ticket";
 import { getGuideByProductCode } from "@/app-controler/affi/getTicket/components/constants";
-
+import { descriptionToHtml, sanitizeHtml, RICH_CLS } from "@/lib/description";
 type Props = {
   product: ProductBanaType;
   onClose: () => void;
@@ -35,6 +35,7 @@ export default function ProductDetailModal({ product, onClose }: Props) {
   const texts = getGuideByProductCode(product.site_code, product.code);
   const guides = Array.isArray(texts) ? texts.filter((t) => typeof t === "string" && t) : [];
   const descLines = splitDescription(product.description);
+  const descHtml = sanitizeHtml(descriptionToHtml(product.description));
 
   return createPortal(
     <div
@@ -88,18 +89,14 @@ export default function ProductDetailModal({ product, onClose }: Props) {
 
         {/* Nội dung cuộn được */}
         <div className="flex-1 space-y-4 overflow-y-auto bg-rose-50/40 p-5">
-          {descLines.length > 0 && (
-            <ul className="space-y-2.5 rounded-2xl border border-rose-100 bg-white p-4 shadow-sm">
-              {descLines.map((line, i) => (
-                <li key={i} className="flex gap-2.5 text-sm leading-relaxed text-slate-700">
-                  <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#9b111e]" />
-                  <span>{line}</span>
-                </li>
-              ))}
-            </ul>
+          {descHtml && (
+            <div
+              className={`rounded-2xl border border-rose-100 bg-white p-4 text-sm leading-relaxed text-slate-700 shadow-sm ${RICH_CLS}`}
+              dangerouslySetInnerHTML={{ __html: descHtml }}
+            />
           )}
 
-          {guides.length > 0 && (
+          {/* {guides.length > 0 && (
             <ul className="space-y-2 rounded-2xl border border-rose-100 bg-rose-50/70 p-4">
               {guides.map((text, i) => (
                 <li key={i} className="flex gap-2 text-sm leading-relaxed text-slate-700">
@@ -108,7 +105,7 @@ export default function ProductDetailModal({ product, onClose }: Props) {
                 </li>
               ))}
             </ul>
-          )}
+          )} */}
         </div>
       </div>
     </div>,

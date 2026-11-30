@@ -34,6 +34,7 @@ const intForm: SearchProductType = {
   name: "",
   site_code: "",
 };
+
 export default function PriceManagement({ listSite }: PriceManagementProps) {
   const [totalPages, setTotalPage] = useState(0);
   const [params, setParams] = useState<SearchTableType<SearchProductType>>({
@@ -181,12 +182,11 @@ export default function PriceManagement({ listSite }: PriceManagementProps) {
       key: "update_product",
       title: "",
       align: "center",
-      render: (row) =>
-        getSideItem(row.site_code, listSite)?.in_system ? (
-          <Button size="sm" onClick={() => handleEditProduct(row)}>
-            Sửa vé
-          </Button>
-        ) : null,
+      render: (row) => (
+        <Button size="sm" onClick={() => handleEditProduct(row)}>
+          Sửa vé
+        </Button>
+      ),
     },
     {
       key: "update_agent_price",
