@@ -76,14 +76,15 @@ export const sendMailTicketInSystem = async (orderData: any, callback: Function)
   if (data) {
     payloadUpdate.status = STATUS_COMMON_TYPE.SUCCESS;
     payloadUpdate.description = "";
+    await updateStatusOrder(payloadUpdate);
     toast.success("Đặt vé thành công");
     if (callback) {
       callback();
     }
     return true;
   } else {
+    await updateStatusOrder(payloadUpdate);
     toast.error("Có lỗi xảy ra, liên hệ để được hỗ trợ");
   }
-  updateStatusOrder(payloadUpdate);
   return false;
 };

@@ -71,7 +71,6 @@ export const getProductAndDesc = async (siteCode: string, date: string) => {
         `SAP không cấu hình mở bán cho sản phẩm vào ngày ${dayjs(date, SERVER_DATE_FORMAT).format(BASIC_DATE_FORMAT)}`
       );
     }
-    console.log("mapProductInSystem", groupTickets(data.result, mapProductInSystem));
     return groupTickets(data.result, mapProductInSystem);
   } catch (e) {
     setToastMessage("Có lỗi xảy ra! Thử lại sau");
