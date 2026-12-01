@@ -1,5 +1,5 @@
 import { BASIC_DATE_FORMAT } from "@/helpers/dateTime";
-import { AgentPriceType, ProductBanaType, ResultListProductType, SiteType } from "@/types/ticket";
+import { AgentPriceType, ProductBanaType, SiteType } from "@/types/ticket";
 import dayjs from "dayjs";
 import z from "zod";
 
@@ -20,7 +20,7 @@ export type BookingFormProps = {
   loading: boolean;
   listSite: SiteType[];
   formData: any;
-  listProduct: ResultListProductType[];
+  listProduct: ProductBanaType[];
   quantities: Record<string, number>;
   totalTickets: number;
   total: number;

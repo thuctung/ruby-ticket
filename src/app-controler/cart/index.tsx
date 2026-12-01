@@ -187,7 +187,7 @@ export default function CartController() {
         siteCode: site_code,
         siteName: site_name,
         quantity: item.quantity,
-        usageDate: item.product?.pricePolicy?.usageDate || "",
+        usageDate: dayjs(formData.date_use, BASIC_DATE_FORMAT).format(SERVER_DATE_FORMAT),
         usageDateTo: item.product?.pricePolicy?.validDateTo || "",
         performanceId: item.product?.performances?.[0]?.performanceId || "",
         productsName: item.product.name,

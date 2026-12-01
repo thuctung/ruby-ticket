@@ -9,8 +9,6 @@ import SearchBar from "./SearchBar";
 import TicketTabs from "./TicketTabs";
 import { ProductBanaType } from "@/types/ticket";
 import { geNoteSiteCode } from "./constants";
-import OrderAffSummary from "../Affilate/Summary";
-import { getOrder } from "../Affilate/constants";
 import { SITE_CODES } from "@/commons/constant";
 import ProductCard from "./ProductCard";
 import SummaryCustomer from "./SumaryCustomer";
@@ -58,10 +56,9 @@ export default function CustomerForm({
     let listTicket: ProductBanaType[] = [];
     const listPersonType: string[] = [];
     listProduct.forEach((item) => {
-      listTicket = listTicket.concat([...item.ticket]);
       listPersonType.push(item.personType);
     });
-    return [listTicket.sort((a, b) => (a.order ?? 1) - (b.order ?? 1)), listPersonType];
+    return [listTicket, listPersonType];
   }, [listProduct]);
 
   const listTicketFilter = useMemo(() => {
@@ -71,9 +68,7 @@ export default function CustomerForm({
     } else {
       result = tickets.filter((item) => item.personType === filter);
     }
-    if (siteCode === SITE_CODES.BANAHILL) {
-      return result.sort((a, b) => getOrder(a?.id || 1) - getOrder(b?.id || 1));
-    }
+
     return result;
   }, [filter, tickets, siteCode]);
 
