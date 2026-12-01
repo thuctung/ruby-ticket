@@ -4,14 +4,13 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   getListAgentPriceDefaultBySite,
   getPriceBuyAgentLevel,
-  getProductBySiteSun,
   getProductionInSystem,
   getSiteByFormType,
 } from "./api";
 import {
   AgentPriceType,
+  ProductBanaType,
   ProductSubmitType,
-  ResultListProductType,
   SiteType,
   SubmitSelectTicket,
 } from "@/types/ticket";
@@ -27,6 +26,7 @@ import { useCommonStore } from "@/stores/useCommonStore";
 import { useCartStore } from "@/stores/useCartStore";
 import { ROLES } from "@/commons/constant";
 import { mapAgentPriceByProductCode } from "@/app-controler/buy-ticket/contants";
+import { getProductAndDesc } from "@/app-controler/buy-ticket/apis";
 
 const initFormValues = {
   email: "",
@@ -59,7 +59,7 @@ export default function GetTicketForm({
 
   const [loading, setLoading] = useState(false);
 
-  const [listProduct, setListProductSun] = useState<ResultListProductType[]>([]);
+  const [listProduct, setListProductSun] = useState<ProductBanaType[]>([]);
 
   const [agentPriceDefault, setAgentPriceDefault] = useState(0);
 
@@ -74,8 +74,7 @@ export default function GetTicketForm({
   }, [listSite, siteCode]);
 
   const selectedLines = useMemo(() => {
-    const listProductSeletect = listProduct.flatMap((item) => item.ticket);
-    return listProductSeletect.filter((t) => (quantities[t.code] ?? 0) > 0);
+    return listProduct.filter((t) => (quantities[t.code] ?? 0) > 0);
   }, [listProduct, quantities]);
 
   const totalTickets = selectedLines.reduce((sum, t) => sum + (quantities[t.code] ?? 0), 0);
@@ -124,7 +123,7 @@ export default function GetTicketForm({
     if (currentSite) {
       let data: any = [];
       if (!currentSite.in_system) {
-        data = await getProductBySiteSun(
+        data = await getProductAndDesc(
           siteCode,
           dayjs(formData.date_use, BASIC_DATE_FORMAT).format(SERVER_DATE_FORMAT)
         );

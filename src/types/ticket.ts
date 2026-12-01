@@ -178,8 +178,6 @@ type PerformancesType = {
   startDate: string;
 };
 
-export type ResultListProductType = { personType: string; ticket: ProductBanaType[] };
-
 export interface ProductBanaType {
   closeTime: string;
   code: string;

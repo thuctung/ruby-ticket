@@ -1,0 +1,38 @@
+export const TICKET_THEME = {
+  ADULT: {
+    accent: "bg-sky-500",
+    bg: "from-sky-50 via-white to-sky-100/70",
+    border: "border-sky-100",
+    badgeBg: "bg-sky-100",
+    badgeText: "text-sky-700",
+    notch: "border-sky-100",
+    btn: "hover:bg-sky-100 hover:text-sky-700",
+  },
+  CHILD: {
+    accent: "bg-amber-500",
+    bg: "from-amber-50 via-white to-amber-100/70",
+    border: "border-amber-100",
+    badgeBg: "bg-amber-100",
+    badgeText: "text-amber-700",
+    notch: "border-amber-100",
+    btn: "hover:bg-amber-100 hover:text-amber-700",
+  },
+  SENIOR: {
+    accent: "bg-violet-500",
+    bg: "from-violet-50 via-white to-violet-100/70",
+    border: "border-violet-100",
+    badgeBg: "bg-violet-100",
+    badgeText: "text-violet-700",
+    notch: "border-violet-100",
+    btn: "hover:bg-violet-100 hover:text-violet-700",
+  },
+  default: {
+    accent: "bg-emerald-500",
+    bg: "from-emerald-50 via-white to-emerald-100/70",
+    border: "border-emerald-100",
+    badgeBg: "bg-emerald-100",
+    badgeText: "text-emerald-700",
+    notch: "border-emerald-100",
+    btn: "hover:bg-emerald-100 hover:text-emerald-700",
+  },
+} as const;

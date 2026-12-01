@@ -32,7 +32,7 @@ export default function SideBarManager({
       <aside
         className={[
           "fixed md:sticky top-10 left-0 h-screen z-40 flex flex-col gap-5 ",
-          "bg-paper border-r border-line px-3.5 py-5 bg-white top-[40px]",
+          "bg-[#80000f05] border-r border-line px-3.5 py-5  top-[40px]",
           "transition-[width,transform, top] duration-300 ease-in-out overflow-x-hidden",
           collapsed ? "md:w-[76px]" : "md:w-[264px]",
           "w-[264px]",

@@ -79,7 +79,8 @@ export default function PriceManagement({ listSite }: PriceManagementProps) {
       toast.warning("Vui nhập thông tin tìm kiếm");
       return;
     }
-    fetchListProduct(params);
+    setParams((pre) => ({ ...pre, currentPage: 1 }));
+    fetchListProduct({ ...params, currentPage: 1 });
   };
 
   useEffect(() => {

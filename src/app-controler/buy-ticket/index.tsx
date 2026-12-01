@@ -5,26 +5,13 @@ import { useSearchParams } from "next/navigation";
 import dayjs from "dayjs";
 import { useTranslation } from "@/lib/i18n/client";
 
-import {
-  AgentPriceType,
-  CategorySubmitType,
-  ProductBanaType,
-  ResultListProductType,
-  SiteType,
-} from "@/types/ticket";
-import { ProfileType } from "@/types";
+import { AgentPriceType, CategorySubmitType, ProductBanaType, SiteType } from "@/types/ticket";
 import { getSideItem, ROLES, SITE_CODES } from "@/commons/constant";
 import { BASIC_DATE_FORMAT, SERVER_DATE_FORMAT } from "@/helpers/dateTime";
-import { useProfileStore } from "@/stores/useProfileStore";
 import { useCartStore } from "@/stores/useCartStore";
-import {
-  getPriceBuyAgentLevel,
-  getProductBySiteSun,
-  getProductionInSystem,
-} from "@/components/GetTicketForm/api";
+import { getPriceBuyAgentLevel, getProductionInSystem } from "@/components/GetTicketForm/api";
 import { getPriceAgentAndMultiple } from "@/components/GetTicketForm/constants";
 import { geNoteSiteCode } from "@/components/GetTicketForm/Customer/constants";
-import { getOrder } from "@/components/GetTicketForm/Affilate/constants";
 
 import Hero from "./components/Hero";
 import { FormDataType } from "./type";
@@ -39,7 +26,6 @@ import { mapAgentPriceByProductCode } from "./contants";
 
 export default function BuyTicketController() {
   const { t, lng } = useTranslation();
-  const profile: ProfileType = useProfileStore((state: any) => state.profile);
 
   const searchParams = useSearchParams();
   const siteURL = searchParams.get("site");
@@ -54,7 +40,7 @@ export default function BuyTicketController() {
     setFormData,
   } = useCartStore((s) => s);
 
-  const [listProduct, setListProductSun] = useState<ResultListProductType[]>([]);
+  const [listProduct, setListProductSun] = useState<ProductBanaType[]>([]);
   const [agentPriceDefault, setAgentPriceDefault] = useState(0);
   const [mapAgentPrice, setMapAgentPrice] = useState<Map<string, AgentPriceType>>(new Map());
   const [listCategory, setListCategory] = useState<CategorySubmitType[]>([]);
@@ -76,17 +62,21 @@ export default function BuyTicketController() {
   const priceLevel = ROLES.CUSTOMER;
 
   const [tickets, personTypes] = useMemo(() => {
-    let listTicket: ProductBanaType[] = [];
-    const listPersonType: string[] = [];
+    let resultList: ProductBanaType[] = [];
+    const listPersonType: Map<string, string> = new Map();
     listProduct.forEach((item) => {
-      listTicket = listTicket.concat([...item.ticket]);
-      listPersonType.push(item.personType);
+      listPersonType.set(item.personType, item.personType);
+      resultList.push({
+        ...item,
+        pinalPrice: getPriceAgentAndMultiple(
+          item,
+          ROLES.CUSTOMER,
+          mapAgentPrice,
+          agentPriceDefault
+        ),
+      });
     });
-    listTicket = listTicket.map((items) => ({
-      ...items,
-      pinalPrice: getPriceAgentAndMultiple(items, ROLES.CUSTOMER, mapAgentPrice, agentPriceDefault),
-    }));
-    return [listTicket.sort((a, b) => (a.order ?? 1) - (b.order ?? 1)), listPersonType];
+    return [resultList, Array.from(listPersonType.values())];
   }, [listProduct, mapAgentPrice, agentPriceDefault]);
 
   const listProductFilter = useMemo(() => {
@@ -95,9 +85,6 @@ export default function BuyTicketController() {
       result = tickets;
     } else {
       result = tickets.filter((item) => item.personType === filter);
-    }
-    if (formData.site_code === SITE_CODES.BANAHILL) {
-      return [...result].sort((a, b) => getOrder(a?.id || 1) - getOrder(b?.id || 1));
     }
     return result;
   }, [filter, tickets, formData.site_code]);

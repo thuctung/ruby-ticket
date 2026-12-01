@@ -1,9 +1,8 @@
 "use client";
 
-import { BOOKING_FORM_TYPE, BookingFormProps, PRODUCT_TYPE } from "../constants";
+import { BOOKING_FORM_TYPE, BookingFormProps } from "../constants";
 import SearchBar from "../Customer/SearchBar";
 import OrderAffSummary from "./Summary";
-import { getOrder } from "./constants";
 import { useMemo, useState } from "react";
 import TicketTabs from "../Customer/TicketTabs";
 import TicketCardAff from "./TicketCardAff";
@@ -32,14 +31,18 @@ export default function AffilateBooking({
 }: BookingFormProps) {
   const [filter, setFilter] = useState("");
 
-  const [listProductFilter, listType] = useMemo(() => {
-    const listType = listProduct.map((product) => product.personType);
-    if (!filter) {
-      return [listProduct, listType];
-    } else {
-      const filterList = listProduct.filter((product) => product.personType === filter) || [];
-      return [filterList, listType];
-    }
+  const listType = useMemo(() => {
+    const listPersonType: Map<string, string> = new Map();
+    listProduct.forEach((item) => {
+      listPersonType.set(item.personType, item.personType);
+    });
+    return Array.from(listPersonType.values());
+  }, [listProduct]);
+
+  const listProductFilter = useMemo(() => {
+    return !filter
+      ? listProduct
+      : listProduct.filter((product) => product.personType === filter) || [];
   }, [listProduct, filter]);
 
   return (
@@ -65,36 +68,20 @@ export default function AffilateBooking({
       <div className="mx-auto">
         <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[1fr_360px] lg:items-start lg:gap-8">
           <div className="space-y-6 ">
-            {listProductFilter.map((item, index: number) => (
-              <section
-                key={index}
-                className=" md:p-6 sm:p-8 bg-[#fffaf0] md:rounded-2xl md:border md:border-[#E3DFCF]"
-              >
-                <h2 className="text-xl font-semibold text-[#ff0f0f]">
-                  {PRODUCT_TYPE[item.personType as keyof typeof PRODUCT_TYPE] || item.personType}
-                </h2>
-
-                {item.ticket
-                  .sort((a, b) => getOrder(a?.id || 1) - getOrder(b?.id || 1))
-                  .map((product) => (
-                    <div key={product.code}>
-                      <TicketCardAff
-                        ticket={product}
-                        quantities={quantities[product.code]}
-                        formType={formType}
-                        mapAgentPrice={mapAgentPrice}
-                        setQty={setQty}
-                        agentPriceDefault={agentPriceDefault}
-                      />
-                    </div>
-                  ))}
-              </section>
+            {listProductFilter.map((product) => (
+              <div key={product.code}>
+                <TicketCardAff
+                  ticket={product}
+                  quantities={quantities[product.code]}
+                  formType={formType}
+                  mapAgentPrice={mapAgentPrice}
+                  setQty={setQty}
+                  agentPriceDefault={agentPriceDefault}
+                />
+              </div>
             ))}
-
-            {/* Step 2 — ticket name + quantity, side by side */}
           </div>
 
-          {/* Right: summary (ticket stub) */}
           <OrderAffSummary
             siteName={siteName}
             dateUse={formData.date_use}
