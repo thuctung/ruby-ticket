@@ -104,6 +104,8 @@ export const GET_PRODUCT_PARAMS = "/api/auth/admin/ticket-price/get-products";
 
 export const UPDATE_PRODUCT = "/api/auth/admin/products/update";
 
+export const GET_PRODOCT_BY_SITE = "/api/auth/admin/products/get-list-by-site";
+
 export const DELETE_PRODUCT = "/api/auth/admin/ticket-price/delete-product";
 
 export const UPDATE_PRODUCT_PRICES = "/api/auth/admin/products/sync-product/update-price";

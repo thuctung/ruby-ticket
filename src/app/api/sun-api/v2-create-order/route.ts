@@ -13,15 +13,39 @@ import { updateOrderError } from "@/helpers/update-status-order";
 export async function POST(req: Request) {
   const body: CreateOrderSunGroupPayload = await req.json();
   const { date_use, order_id, thirdPartyNumber, products, email, phone, fullname, haveFOC } = body;
+
   try {
-    const { data }: any = await sunWorldApi.post(`/v2/order/create`, {
-      thirdPartyNumber,
-      products,
-      email,
-      phone,
-      fullname,
-    });
-    const { result, messages, success } = data;
+    let sunRes;
+    try {
+      sunRes = await sunWorldApi.post(`/v2/order/create`, {
+        thirdPartyNumber,
+        products,
+        email,
+        phone,
+        fullname,
+      });
+    } catch (err: any) {
+      const status = err.response?.status;
+      const detail = err.response?.data;
+
+      const tag = !err.response
+        ? "SUNWORLD-NO_RESPONSE"
+        : status >= 500
+          ? `SUNWORLD-5XX-${status}`
+          : `SUNWORLD-4XX-${status}`;
+
+      await updateOrderError(order_id, tag);
+      return NextResponse.json(
+        {
+          data: { focTickets: [], customerTickets: [] },
+          messages: detail?.messages?.[0] || "Lỗi khi tạo vé",
+        },
+        { status: 200 }
+      );
+    }
+
+    const { result, messages, success } = sunRes.data;
+
     if (success) {
       const { data, error } = await supabaseAdmin.rpc(DB_TABLE_NAME.FUNC_COMPLETE_ORDER, {
         p_order_id: order_id,

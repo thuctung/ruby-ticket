@@ -17,7 +17,7 @@ export async function POST(request: Request) {
   let query = supabaseAdmin
     .from(DB_TABLE_NAME.PRODUCTS)
     .select("*", { count: "exact" })
-    .order("order", { ascending: false })
+    .order("order", { ascending: true })
     .range(offset, offset + LIMIT_TABLE - 1);
 
   if (name?.trim()) {

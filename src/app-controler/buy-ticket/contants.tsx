@@ -75,3 +75,6 @@ export const styleBtnPayment = ` w-full mt-5 rounded-xl
   disabled:from-gray-300 disabled:via-gray-300 disabled:to-gray-300
   disabled:text-white/80 disabled:shadow-none
   disabled:hover:brightness-100 disabled:active:scale-100`;
+
+export const toMapProductsByCode = <T extends { code: string }>(list: T[] = []): Map<string, T> =>
+  new Map(list.map((item) => [item.code, item]));
