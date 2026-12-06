@@ -17,7 +17,6 @@ import {
   DB_TABLE_NAME,
   ERROR_MESSAGE,
   getSideItem,
-  SITE_CODES,
   STATUS_COMMON_TYPE,
   TYPE_TRANSFER,
 } from "@/commons/constant";
@@ -30,7 +29,6 @@ import { useTranslation } from "@/lib/i18n/client";
 import { CartItemList } from "./components/CartItemList";
 import { OrderSummary } from "./components/OrderSummary";
 import { PaymentMethods } from "./components/PaymentMethods";
-import { RouteDecor } from "./components/RouteDecor";
 import { Coupon, PaymentMethodId, CreatedOrder } from "./types";
 import { CustomerForm } from "./components/CustomerForm";
 import { validateCustomer } from "./components/customer";
@@ -38,7 +36,6 @@ import {
   cancleBooking,
   customerCreateOrder,
   customerCreateOrderTicket,
-  senMailOrderProductInSystem,
   updateStatusOrder,
 } from "../checkout-client/api";
 import { ClientOrderItem, CustomerOrderType } from "../checkout-client/type";
@@ -51,6 +48,8 @@ import {
   PRODUCT_SELECTED_LOCALE,
   sendMailTicketInSystem,
 } from "./helper";
+import { CART_TYPE, getMoneyDiposit } from "./contants";
+import Deposit from "./components/DepositOption";
 
 const initOrderData = {
   dateUse: "",
@@ -62,7 +61,11 @@ const initOrderData = {
   in_system: false,
 };
 
-export default function CartController() {
+export default function CartController({
+  type,
+}: {
+  type: typeof CART_TYPE.CART | typeof CART_TYPE.DEPOSIT;
+}) {
   const clientSupbase = createSupabaseBrowserClient();
   const { t } = useTranslation();
 
@@ -98,6 +101,7 @@ export default function CartController() {
   const [submitting, setSubmitting] = useState(false);
   const [currentOrderData, setCurrentOrderData] = useState<any>(initOrderData);
   const [productSelected, setProductSelected] = useState<ProductSubmitType[]>([]);
+  const [deposit, setDeposit] = useState(30);
 
   const currentSite = useMemo(
     () => getSideItem(formData.site_code, siteList),
@@ -137,6 +141,9 @@ export default function CartController() {
     setCouponError("");
   };
 
+  const amoutLable =
+    type === CART_TYPE.CART ? totalPayment : getMoneyDiposit(deposit, totalPayment);
+
   const customerErrors = useMemo(() => validateCustomer(customerInfo), [customerInfo]);
   const canCheckout = itemsCart.length > 0 && !!payment && !submitting;
 
@@ -167,8 +174,12 @@ export default function CartController() {
     handleDoneQR();
   };
 
+  const saveDataLocalStorage = (products: ProductSubmitType[], orderData: any) => {
+    localStorage.setItem(PRODUCT_SELECTED_LOCALE, JSON.stringify(products));
+    localStorage.setItem(CURRENT_ORDER_DATA, JSON.stringify(orderData));
+  };
+
   const handleBuyTicket = async () => {
-    debugger;
     const paymentCode = getCodeTopup(TYPE_TRANSFER.CUSTOMER);
 
     const in_system = currentSite?.in_system || false;
@@ -246,19 +257,19 @@ export default function CartController() {
         paymentCode,
         siteName: site_name,
       };
-      if (payment === "momo" || payment === "card") {
-        if (!in_system) {
-          localStorage.setItem(PRODUCT_SELECTED_LOCALE, JSON.stringify(products));
-        }
-        localStorage.setItem(CURRENT_ORDER_DATA, JSON.stringify(orderData));
-      }
 
       switch (payment) {
         case "momo": {
+          if (type === CART_TYPE.CART) {
+            saveDataLocalStorage(products, orderData);
+          }
           handlePayMomo(orderCode);
           break;
         }
         case "card": {
+          if (type === CART_TYPE.CART) {
+            saveDataLocalStorage(products, orderData);
+          }
           handleOnePay(orderCode, paymentCode);
           break;
         }
@@ -303,21 +314,25 @@ export default function CartController() {
       clearTimeout(timeCancelOrderRef.current);
       timeCancelOrderRef.current = null;
     }
-    const { in_system } = currentOrderData;
-    if (in_system) {
-      await sendMailTicketInSystem(currentOrderData, () => {
-        setCurrentOrderData(initOrderData);
-        route.push(`/order-success/${currentOrderData.thirdPartyNum}`);
-      });
-      return;
-    } else {
-      await getTicketForCustomer({
-        currentOrderData,
-        productSelected,
-        email: customerInfo.email,
-        route,
-        callback: () => setCurrentOrderData(initOrderData),
-      });
+    if (type === CART_TYPE.CART) {
+      const { in_system } = currentOrderData;
+      if (in_system) {
+        await sendMailTicketInSystem(currentOrderData, () => {
+          setCurrentOrderData(initOrderData);
+          route.push(`/order-success/${currentOrderData.thirdPartyNum}`);
+        });
+        return;
+      } else {
+        await getTicketForCustomer({
+          currentOrderData,
+          productSelected,
+          email: customerInfo.email,
+          route,
+          callback: () => setCurrentOrderData(initOrderData),
+        });
+      }
+    } else if (type === CART_TYPE.DEPOSIT) {
+      //
     }
   };
 
@@ -382,7 +397,7 @@ export default function CartController() {
     ? t("cart.processing")
     : order
       ? t("cart.i_have_transferred")
-      : `${t("cart.payment")} ${itemsCart.length > 0 ? formatVND(totalPayment) : ""}`;
+      : `${t("cart.payment")} ${itemsCart.length > 0 ? formatVND(amoutLable) : ""}`;
 
   return (
     <div className="min-h-screen bg-[#FDF4F6] text-[#2B0A12]">
@@ -438,6 +453,15 @@ export default function CartController() {
               </button>
             </section>
 
+            {type === CART_TYPE.DEPOSIT ? (
+              <Deposit
+                value={deposit}
+                onSelect={(va) => setDeposit(va)}
+                amount={totalPayment}
+                label=""
+              />
+            ) : null}
+
             <CustomerForm errors={customerErrors} showAllErrors={submitted} />
 
             <OrderSummary
@@ -448,6 +472,8 @@ export default function CartController() {
               couponError={couponError}
               onApplyCoupon={applyCoupon}
               onRemoveCoupon={removeCoupon}
+              deposit={deposit}
+              formType={type}
             />
           </div>
         </main>

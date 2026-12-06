@@ -9,7 +9,7 @@ import { ProductInCartType } from "@/types/ticket";
 import { useCartStore } from "@/stores/useCartStore";
 import { useRouter } from "next/navigation";
 import { useTranslation } from "@/lib/i18n/client";
-import { styleBtnPayment } from "../contants";
+import { styleBtnDeposit, styleBtnPayment } from "../contants";
 
 type OrderSummaryProps = {
   siteName: string;
@@ -41,6 +41,10 @@ export default function SummaryCustomer({ siteName }: OrderSummaryProps) {
 
   const moveToCartPage = () => {
     route.push("/cart");
+  };
+
+  const moveToReservation = () => {
+    route.push("/reservation");
   };
 
   return (
@@ -124,6 +128,14 @@ export default function SummaryCustomer({ siteName }: OrderSummaryProps) {
           className={styleBtnPayment}
         >
           {t("buyticket.create_order")}
+        </button>
+        <button
+          onClick={moveToReservation}
+          disabled={listProduct?.length === 0}
+          type="button"
+          className={styleBtnDeposit}
+        >
+          {t("buyticket.deposit_ticket")}
         </button>
       </div>
     </aside>
