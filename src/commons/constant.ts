@@ -34,6 +34,7 @@ export const STATUS_COMMON_TYPE = {
   ACTIVE: "ACTIVE",
   ONHOLD: "ONHOLD",
   PROCESSING: "PROCESSING",
+  DEPOSIT: "DEPOSIT",
 };
 
 export const LIMIT_TABLE = 10;
@@ -115,6 +116,7 @@ export const DB_TABLE_NAME = {
   FUNC_UPADTE_STAUS_BALANCE: "approve_topup",
   FUNC_CUSTOMER_BUY_TICKET: "customer_buy_ticket",
   FUNC_CUSTOMER_CLAIM_TICKET: "claim_customer_order",
+  FUNC_CUSTOMER_TICKET_RESERVATION: "create_ticket_reservation",
   TICKET_TYPES: "ticket_types",
   TICKET_TICKET_VARIANT: "ticket_variants",
   VIEW_TICET_VARIANTS_AND_CATEGORY: "ticket_variants_and_category",
@@ -154,6 +156,7 @@ export const DB_TABLE_NAME = {
   COMPANYS: "companys",
   LINK_IMAGE_SITE: "link_image_site",
   STORAGE_IMAGE: "images",
+  TICET_RESERVATION: "ticket_reservations",
 };
 
 export const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";

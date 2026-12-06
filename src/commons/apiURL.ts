@@ -168,3 +168,8 @@ export const CREATE_PAYMENT_WITH_ONE_PAY = "/api/onepay/create";
 export const ORDER_ITEM_AFTER_PAYMENT = "/api/public/get-order-detail";
 export const CUSTOMER_CLAIM_ORDER = "/api/public/claim-order";
 export const UPDATE_PAYMENT_STATUS = "/api/public/update-payment-status";
+
+// RESERVATION
+
+export const CREATE_RESERVATION_TICKET = "/api/public/reservation-ticket";
+export const GET_RESERVATION_DETAIL = "/api/public/get-reservation-detail";

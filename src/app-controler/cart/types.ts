@@ -24,3 +24,13 @@ export type GetTicketCustomerType = {
   showLoading?: boolean;
   callback?: Function;
 };
+
+export type ResvertionSubmitType = {
+  order_id: string;
+  deposit_percent: number;
+  total_amount: number;
+  deposit_amount: number;
+  remaining_amount: number;
+  status: string;
+  customer_note?: string;
+};

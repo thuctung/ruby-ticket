@@ -5,6 +5,7 @@ import { Tag, X, Check } from "lucide-react";
 import { Coupon } from "../types";
 import { formatVND } from "@/lib/money";
 import { useTranslation } from "@/lib/i18n/client";
+import { CART_TYPE, getMoneyDiposit } from "../contants";
 
 type Props = {
   subtotal: number;
@@ -12,6 +13,8 @@ type Props = {
   total: number;
   appliedCoupon: Coupon | null;
   couponError: string;
+  deposit: number;
+  formType: string;
   onApplyCoupon: (code: string) => void;
   onRemoveCoupon: () => void;
 };
@@ -19,6 +22,8 @@ type Props = {
 export function OrderSummary({
   subtotal,
   discount,
+  deposit,
+  formType,
   total,
   appliedCoupon,
   couponError,
@@ -100,10 +105,32 @@ export function OrderSummary({
             {discount > 0 ? `- ${formatVND(discount)}` : formatVND(0)}
           </dd>
         </div>
-        <div className="flex items-baseline justify-between border-t border-slate-100 pt-3">
-          <dt className="font-bold text-slate-900">{t("cart.total")}</dt>
-          <dd className="text-xl font-extrabold text-[#fe9614] tabular-nums">{formatVND(total)}</dd>
-        </div>
+
+        {formType === CART_TYPE.CART ? (
+          <div className="flex items-baseline justify-between border-t border-slate-100 pt-3">
+            <dt className="font-bold text-slate-900">
+              {formType === CART_TYPE.CART ? t("cart.total") : "Thanh toán trước"}
+            </dt>
+            <dd className="text-xl font-extrabold text-[#fe9614] tabular-nums">
+              {formatVND(total)}
+            </dd>
+          </div>
+        ) : (
+          <>
+            <div className="flex justify-between text-slate-600">
+              <dt>Tiền cọc </dt>
+              <dd className={`tabular-nums ${discount > 0 ? "text-[#1c5b41]" : ""}`}>
+                {formatVND(getMoneyDiposit(deposit, total))}
+              </dd>
+            </div>
+            <div className="flex justify-between text-slate-600">
+              <dt>Còn lại </dt>
+              <dd className={`tabular-nums ${discount > 0 ? "text-[#1c5b41]" : ""}`}>
+                {formatVND(total - getMoneyDiposit(deposit, total))}
+              </dd>
+            </div>
+          </>
+        )}
       </dl>
     </div>
   );

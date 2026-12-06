@@ -13,6 +13,7 @@
   "empty_ticket": "尚未选择任何门票。",
   "total": "总计",
   "create_order": "创建订单",
+  "deposit_ticket": "门票定金",
   "add_to_cart": "添加",
   "learn_more": "了解更多",
   "ticket_multiple": "门票数量必须是以下数量的倍数",
