@@ -29,7 +29,7 @@ import { useTranslation } from "@/lib/i18n/client";
 import { CartItemList } from "./components/CartItemList";
 import { OrderSummary } from "./components/OrderSummary";
 import { PaymentMethods } from "./components/PaymentMethods";
-import { Coupon, PaymentMethodId, CreatedOrder } from "./types";
+import { Coupon, PaymentMethodId, CreatedOrder, ResvertionSubmitType } from "./types";
 import { CustomerForm } from "./components/CustomerForm";
 import { validateCustomer } from "./components/customer";
 import {
@@ -41,7 +41,7 @@ import {
 import { ClientOrderItem, CustomerOrderType } from "../checkout-client/type";
 
 import BankTransferQR from "../affi/topup/components/qrToBank";
-import { paymentMomo, paymentOnePay } from "./apis";
+import { createReservationTicket, paymentMomo, paymentOnePay } from "./apis";
 import {
   CURRENT_ORDER_DATA,
   getTicketForCustomer,
@@ -141,7 +141,7 @@ export default function CartController({
     setCouponError("");
   };
 
-  const amoutLable =
+  const realAmountPayment =
     type === CART_TYPE.CART ? totalPayment : getMoneyDiposit(deposit, totalPayment);
 
   const customerErrors = useMemo(() => validateCustomer(customerInfo), [customerInfo]);
@@ -241,6 +241,7 @@ export default function CartController({
       paymentType: payment!,
       paymentCode,
       orderCode, // in system use thirdPartyNum for ordercde
+      need_payment: realAmountPayment,
     };
     const orderID = await customerCreateOrderTicket(dataSubmit);
 
@@ -274,11 +275,11 @@ export default function CartController({
           break;
         }
         default: {
-          const qrLink = getBankInfo(totalPayment, paymentCode);
+          const qrLink = getBankInfo(realAmountPayment, paymentCode);
           setQRPayment({
             qr: qrLink,
             code: paymentCode,
-            amount: totalPayment,
+            amount: realAmountPayment,
           });
           setOpenQR(true);
           setCurrentOrderData(orderData);
@@ -332,7 +333,19 @@ export default function CartController({
         });
       }
     } else if (type === CART_TYPE.DEPOSIT) {
-      //
+      const payload: ResvertionSubmitType = {
+        order_id: currentOrderData.orderId,
+        deposit_percent: deposit,
+        total_amount: totalPayment,
+        deposit_amount: realAmountPayment,
+        remaining_amount: totalPayment - realAmountPayment,
+        status: STATUS_COMMON_TYPE.ONHOLD,
+      };
+      const { data } = await createReservationTicket(payload);
+      if (data) {
+        toast.success("Cọc vé thành công!");
+        route.push(`/booking-success/${currentOrderData.orderId}`);
+      }
     }
   };
 
@@ -397,7 +410,7 @@ export default function CartController({
     ? t("cart.processing")
     : order
       ? t("cart.i_have_transferred")
-      : `${t("cart.payment")} ${itemsCart.length > 0 ? formatVND(amoutLable) : ""}`;
+      : `${t("cart.payment")} ${itemsCart.length > 0 ? formatVND(realAmountPayment) : ""}`;
 
   return (
     <div className="min-h-screen bg-[#FDF4F6] text-[#2B0A12]">

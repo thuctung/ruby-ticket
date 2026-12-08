@@ -1,0 +1,15 @@
+{
+  "ticketList": "门票列表",
+  "usageDate": "使用日期",
+  "quantity": "数量",
+  "amount": "金额",
+  "totalAmount": "总金额",
+  "bookingSuccess": "预订成功",
+  "bookingDate": "预订日期",
+  "bookingCode": "预订编号",
+  "depositAmount": "定金",
+  "remainingAmount": "剩余金额",
+  "ticketPickupAtCounter": "在售票处取票",
+  "payment": "支付",
+  "explore": "探索"
+}

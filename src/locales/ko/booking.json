@@ -1,0 +1,15 @@
+{
+  "ticketList": "티켓 목록",
+  "usageDate": "사용 날짜",
+  "quantity": "수량",
+  "amount": "금액",
+  "totalAmount": "총 금액",
+  "bookingSuccess": "예약이 완료되었습니다",
+  "bookingDate": "예약 날짜",
+  "bookingCode": "예약 번호",
+  "depositAmount": "예약금",
+  "remainingAmount": "잔액",
+  "ticketPickupAtCounter": "매표소에서 티켓 수령",
+  "payment": "결제",
+  "explore": "둘러보기"
+}

@@ -12,6 +12,7 @@ import viCondition from "./vi/conditions.json";
 import viRefund from "./vi/refund.json";
 import vimomoPayment from "./vi/momo-payment.json";
 import viTrophy from "./vi/trophy.json";
+import viBooking from "./vi/booking.json";
 
 import enCommon from "./en/common.json";
 import enHomepage from "./en/homepage.json";
@@ -27,6 +28,7 @@ import enCondition from "./en/conditions.json";
 import enRefund from "./en/refund.json";
 import enmomoPayment from "./en/momo-payment.json";
 import enTrophy from "./en/trophy.json";
+import enBooking from "./en/booking.json";
 
 import zhCommon from "./zh/common.json";
 import zhHomepage from "./zh/homepage.json";
@@ -42,6 +44,7 @@ import zhCondition from "./zh/conditions.json";
 import zhRefund from "./zh/refund.json";
 import zhmomoPayment from "./zh/momo-payment.json";
 import zhTrophy from "./zh/trophy.json";
+import zhBooking from "./zh/booking.json";
 
 import koCommon from "./ko/common.json";
 import koHomepage from "./ko/homepage.json";
@@ -57,6 +60,7 @@ import koCondition from "./ko/conditions.json";
 import koRefund from "./ko/refund.json";
 import komomoPayment from "./ko/momo-payment.json";
 import koTrophy from "./ko/trophy.json";
+import koBooking from "./ko/booking.json";
 
 export const resources = {
   vi: {
@@ -75,6 +79,7 @@ export const resources = {
       refund: viRefund,
       momoPayment: vimomoPayment,
       trophy: viTrophy,
+      booking: viBooking,
     },
   },
   en: {
@@ -93,6 +98,7 @@ export const resources = {
       refund: enRefund,
       momoPayment: enmomoPayment,
       trophy: enTrophy,
+      booking: enBooking,
     },
   },
   zh: {
@@ -111,6 +117,7 @@ export const resources = {
       refund: zhRefund,
       momoPayment: zhmomoPayment,
       trophy: zhTrophy,
+      booking: zhBooking,
     },
   },
   ko: {
@@ -129,6 +136,7 @@ export const resources = {
       refund: koRefund,
       momoPayment: komomoPayment,
       trophy: koTrophy,
+      booking: koBooking,
     },
   },
 };

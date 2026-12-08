@@ -85,8 +85,8 @@ export function getOnePayConfig() {
   const accessCode = process.env.ONEPAY_ACCESS_CODE;
   const returnUrl = process.env.ONEPAY_RETURN_URL;
   const ipnUrl = process.env.ONEPAY_IPN_URL;
-
-  if (!merchantId || !accessCode || !returnUrl || !ipnUrl) {
+  const hashCode = process.env.ONEPAY_HASH_CODE;
+  if (!merchantId || !accessCode || !returnUrl || !ipnUrl || !hashCode) {
     throw new Error("Missing OnePay configuration");
   }
 
@@ -95,5 +95,21 @@ export function getOnePayConfig() {
     accessCode,
     returnUrl,
     ipnUrl,
+    hashCode,
   };
+}
+
+export function createVpcSecureHash(params: Record<string, string>, secureSecret: string) {
+  const rawData = Object.entries(params)
+    .filter(
+      ([key, value]) =>
+        (key.startsWith("vpc_") || key.startsWith("user_")) &&
+        key !== "vpc_SecureHash" &&
+        value !== ""
+    )
+    .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+    .map(([key, value]) => `${key}=${value}`)
+    .join("&");
+
+  return createHmac("sha256", secureSecret).update(rawData, "utf8").digest("hex").toUpperCase();
 }

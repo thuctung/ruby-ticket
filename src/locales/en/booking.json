@@ -1,0 +1,15 @@
+{
+  "ticketList": "Ticket List",
+  "usageDate": "Usage Date",
+  "quantity": "Quantity",
+  "amount": "Amount",
+  "totalAmount": "Total Amount",
+  "bookingSuccess": "Booking Successful",
+  "bookingDate": "Booking Date",
+  "bookingCode": "Booking Code",
+  "depositAmount": "Deposit Amount",
+  "remainingAmount": "Remaining Balance",
+  "ticketPickupAtCounter": "Pick Up Tickets at the Counter",
+  "payment": "Payment",
+  "explore": "Explore"
+}
