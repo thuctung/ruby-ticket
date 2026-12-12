@@ -42,12 +42,7 @@ import { ClientOrderItem, CustomerOrderType } from "../checkout-client/type";
 
 import BankTransferQR from "../affi/topup/components/qrToBank";
 import { createReservationTicket, paymentMomo, paymentOnePay } from "./apis";
-import {
-  CURRENT_ORDER_DATA,
-  getTicketForCustomer,
-  PRODUCT_SELECTED_LOCALE,
-  sendMailTicketInSystem,
-} from "./helper";
+import { getTicketForCustomer, sendMailTicketInSystem } from "./helper";
 import { CART_TYPE, getMoneyDiposit } from "./contants";
 import Deposit from "./components/DepositOption";
 
@@ -174,17 +169,13 @@ export default function CartController({
     handleDoneQR();
   };
 
-  const saveDataLocalStorage = (products: ProductSubmitType[], orderData: any) => {
-    localStorage.setItem(PRODUCT_SELECTED_LOCALE, JSON.stringify(products));
-    localStorage.setItem(CURRENT_ORDER_DATA, JSON.stringify(orderData));
-  };
-
   const handleBuyTicket = async () => {
     const paymentCode = getCodeTopup(TYPE_TRANSFER.CUSTOMER);
 
     const in_system = currentSite?.in_system || false;
     const thirdPartyNum = generateThirdPartyCode(in_system);
     const { email, phone, fullname } = customerInfo;
+    debugger;
     let passProcess = true;
     let dataOrderSunWorld: TicketReponseType | any = {};
     let site_code = formData.site_code || currentSite?.code || "";
@@ -192,7 +183,7 @@ export default function CartController({
 
     const products = itemsCart.map((item) => {
       site_code = item.product.site_code;
-      site_name = item.product.site?.name || "";
+      site_name = item.product.site?.name || site_name;
       const itemSubmit: ProductSubmitType = {
         productCode: item.product.code,
         siteCode: site_code,
@@ -242,6 +233,7 @@ export default function CartController({
       paymentCode,
       orderCode, // in system use thirdPartyNum for ordercde
       need_payment: realAmountPayment,
+      in_system,
     };
     const orderID = await customerCreateOrderTicket(dataSubmit);
 
@@ -261,16 +253,10 @@ export default function CartController({
 
       switch (payment) {
         case "momo": {
-          if (type === CART_TYPE.CART) {
-            saveDataLocalStorage(products, orderData);
-          }
           handlePayMomo(orderCode);
           break;
         }
         case "card": {
-          if (type === CART_TYPE.CART) {
-            saveDataLocalStorage(products, orderData);
-          }
           handleOnePay(orderCode, paymentCode);
           break;
         }

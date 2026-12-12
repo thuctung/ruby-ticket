@@ -41,8 +41,6 @@ export const getTicketForCustomer = async ({
   }
   return false;
 };
-export const PRODUCT_SELECTED_LOCALE = "PRODUCT_SELECTED_LOCALE";
-export const CURRENT_ORDER_DATA = "CURRENT_ORDER_DATA";
 
 export const sendMailTicketInSystem = async (orderData: any, callback: Function) => {
   const { siteCode, orderId, dateUse, formData, thirdPartyNum, siteName, products, paymentCode } =

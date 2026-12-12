@@ -24,6 +24,8 @@ export const UPDATE_STATUS_TOPUP_MGT = "/api/auth/admin/topup-mgt/update-status"
 
 export const CREATE_ORDER_TICKET = "/api/auth/affiliate/get-ticket/create-order";
 
+export const GET_ORDER_ITEMS = "/api/public/get-order-items";
+
 export const SEND_MAIL_TICKET_NUI_THAN_TAI =
   "/api/auth/affiliate/get-ticket/send-mail-nui-than-tai";
 
