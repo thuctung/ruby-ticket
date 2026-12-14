@@ -30,7 +30,7 @@ const METHODS: {
     id: "card",
     name: "cart.credit_debit_card",
     desc: "Visa, Mastercard, JCB",
-    icon: <CreditCard className="h-5 w-5" />,
+    icon: <Image alt="" src="/icons/credit_card.svg" width={30} height={15} />,
     disable: true,
   },
 ];

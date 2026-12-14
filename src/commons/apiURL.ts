@@ -24,6 +24,8 @@ export const UPDATE_STATUS_TOPUP_MGT = "/api/auth/admin/topup-mgt/update-status"
 
 export const CREATE_ORDER_TICKET = "/api/auth/affiliate/get-ticket/create-order";
 
+export const GET_ORDER_ITEMS = "/api/public/get-order-items";
+
 export const SEND_MAIL_TICKET_NUI_THAN_TAI =
   "/api/auth/affiliate/get-ticket/send-mail-nui-than-tai";
 
@@ -168,3 +170,8 @@ export const CREATE_PAYMENT_WITH_ONE_PAY = "/api/onepay/create";
 export const ORDER_ITEM_AFTER_PAYMENT = "/api/public/get-order-detail";
 export const CUSTOMER_CLAIM_ORDER = "/api/public/claim-order";
 export const UPDATE_PAYMENT_STATUS = "/api/public/update-payment-status";
+
+// RESERVATION
+
+export const CREATE_RESERVATION_TICKET = "/api/public/reservation-ticket";
+export const GET_RESERVATION_DETAIL = "/api/public/get-reservation-detail";

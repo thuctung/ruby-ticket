@@ -25,6 +25,8 @@ export async function processOnePayResult(params: Record<string, string>): Promi
   const orderInfo = params.vpc_OrderInfo;
   const amount = params.vpc_Amount;
   const responseCode = params.vpc_TxnResponseCode;
+  const resMessage = params.vpc_Message;
+  const secureHash = params.vpc_SecureHash;
   const transactionNo = params.vpc_TransactionNo || "";
 
   if (!merchTxnRef || !merchant || !orderInfo || !amount || !responseCode) {

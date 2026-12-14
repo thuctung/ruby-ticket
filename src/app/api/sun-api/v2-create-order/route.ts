@@ -76,7 +76,7 @@ export async function POST(req: Request) {
         const { focTickets, customerTickets } = getTicketFOCAndCutomer(ticketBuild);
 
         return NextResponse.json(
-          { data: { focTickets, customerTickets }, messages: "" },
+          { data: { focTickets, customerTickets, result }, messages: "" },
           { status: 200 }
         );
       } else {

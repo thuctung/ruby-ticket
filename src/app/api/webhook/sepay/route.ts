@@ -38,7 +38,7 @@ export async function POST(req: any) {
         if (order && order.status === STATUS_COMMON_TYPE.PENDING) {
           let status_payment = STATUS_COMMON_TYPE.SUCCESS;
           let description = "";
-          if (transferAmount < order.total_amount) {
+          if (transferAmount < order.need_payment) {
             status_payment = STATUS_COMMON_TYPE.ERROR;
             description = "Số tiền thanh toán không đúng";
             resMessage = "Số tiền thanh toán không đúng";

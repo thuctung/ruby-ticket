@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { randomBytes } from "node:crypto";
 
-import { buildOnePayUrl, getOnePayConfig } from "@/lib/onepay";
+import { buildOnePayUrl, createVpcSecureHash, getOnePayConfig } from "@/lib/onepay";
 import { supabaseAdmin } from "@/lib/supabase/server";
 import { DB_TABLE_NAME, ROLES, STATUS_COMMON_TYPE } from "@/commons/constant";
 
@@ -88,8 +88,8 @@ export async function POST(request: NextRequest) {
       .insert({
         order_id: order.id,
         order_code: order.order_code,
-        merch_txn_ref: merchTxnRef,
-        amount_vpc: amountVpc,
+        merch_txn_ref: paymentCode,
+        amount_vpc: amount,
         currency: "VND",
         status: STATUS_COMMON_TYPE.PENDING,
       });
@@ -111,7 +111,7 @@ export async function POST(request: NextRequest) {
 
       vpc_Locale: "en",
 
-      vpc_MerchTxnRef: merchTxnRef,
+      vpc_MerchTxnRef: paymentCode,
       vpc_OrderInfo: order.order_code,
       vpc_Amount: String(amountVpc),
 
@@ -121,10 +121,13 @@ export async function POST(request: NextRequest) {
 
       vpc_ReturnURL: config.returnUrl,
       vpc_CallbackURL: config.ipnUrl,
+      vpc_SecureHash: "",
 
-      AgainLink: process.env.NEXT_PUBLIC_SITE_URL!,
-      Title: "MoonPrice - Payment",
+      AgainLink: process.env.NEXT_PUBLIC_APP_URL!,
+      Title: "Ruby Travel - Payment",
     };
+
+    params.vpc_SecureHash = createVpcSecureHash(params, config.hashCode);
 
     // 7. Generate signed payment URL
     const paymentUrl = buildOnePayUrl(params);

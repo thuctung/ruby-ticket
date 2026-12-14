@@ -63,13 +63,14 @@ export const downloadTicketPDF = async (
   focTicket: TicketResultQRType[]
 ) => {
   const PAGE_W = 250;
-  const PAGE_H = 630;
+  const PAGE_H = 700;
   const pdf = new jsPDF({
     unit: "px",
     format: [PAGE_W, PAGE_H],
   });
 
   const finalList = [...tickets, ...focTicket];
+  console.log("finalList", finalList);
 
   const fontBase64 = await getFontBase64Client();
   const fontBold = await getFontBold64Client();
@@ -136,8 +137,6 @@ export const downloadTicketPDF = async (
     const titleBarPadding = 8;
     const titleBarH = titleLines.length * lineHeight + titleBarPadding * 2 - 4;
 
-    // pdf.setFillColor(...RED_BRIGHT);
-    // pdf.rect(8, y, PAGE_W - 16, titleBarH, "F");
     pdf.setTextColor(0, 0, 0);
     titleLines.forEach((line: string, idx: number) => {
       pdf.text(line, PAGE_W / 2, y + titleBarPadding + 6 + idx * lineHeight, {
@@ -149,15 +148,31 @@ export const downloadTicketPDF = async (
     const leftX = 18;
     const rightX = PAGE_W - 18;
 
-    // ===== Site Name / đối tượng / Nhà Hàng  =====
+    // ===== Site Name
     pdf.setFontSize(10);
     pdf.setTextColor(...RED_LABEL);
     pdf.setFont("Roboto", "normal");
     pdf.text("Site:", leftX, y);
     pdf.setTextColor(...TEXT_DARK);
+    pdf.setFontSize(11);
     pdf.setFont("Roboto", "bold");
     pdf.text(get(SITE_SUB_GROUP, t.siteCode), leftX + 18, y);
 
+    // ===== SHOW TIME =====
+    if (t.showTime) {
+      y += 12;
+      pdf.setTextColor(...RED_LABEL);
+      pdf.setFont("Roboto", "normal");
+      pdf.setFontSize(10);
+      pdf.text("Thời gian/Time:", leftX, y);
+      pdf.setTextColor(...TEXT_DARK);
+
+      pdf.setFontSize(11);
+      pdf.setFont("Roboto", "bold");
+      pdf.text(t.showTime, leftX + 54, y);
+    }
+
+    // đối tượng
     if (!isFOCTicket) {
       y += 12;
       pdf.setTextColor(...RED_LABEL);
@@ -165,59 +180,15 @@ export const downloadTicketPDF = async (
       pdf.text("Đối tượng/Type:", leftX, y);
       pdf.setTextColor(...TEXT_DARK);
       pdf.setFont("Roboto", "bold");
-      pdf.text(getPerSonTypeName(t.personType), leftX + 57, y);
+      pdf.text(getPerSonTypeName(t.personType), leftX + 59, y);
     }
-
-    if (t.restaurantName) {
-      y += 12;
-      pdf.setTextColor(...RED_LABEL);
-      pdf.setFont("Roboto", "normal");
-      pdf.text("Khu vực/Restaurant:", leftX, y);
-
-      pdf.setTextColor(...TEXT_DARK);
-      pdf.setFont("Roboto", "bold");
-      pdf.text(t.restaurantName, leftX + 71, y, { align: "left" });
-      // y += 12;
-      // pdf.setTextColor(...RED_LABEL);
-      // pdf.text("Giờ/Time:", leftX, y);
-
-      // pdf.setTextColor(...TEXT_DARK);
-      // pdf.text(t.time, leftX + 36, y, { align: "left" });
-    }
-
-    y += 16;
-    // ===== MÃ ĐƠN (trái) / ORDER (phải) =====
-
-    pdf.setTextColor(...RED_LABEL);
-    pdf.setFont("Roboto", "normal");
-    pdf.setFontSize(7);
-    pdf.text("MÃ ĐƠN", leftX, y);
-    pdf.text("MÃ BOOKING", rightX - 40, y, { align: "right" });
-
-    y += 6;
-
-    pdf.setFont("Roboto", "bold");
-    pdf.setFillColor(...RED_DARK);
-    pdf.setTextColor(255, 255, 255);
-    pdf.setFontSize(10);
-
-    pdf.roundedRect(leftX, y, 90, 18, 4, 4, "F");
-    pdf.text(String(t.orderCode), leftX + 45, y + 12, { align: "center" });
-
-    pdf.setFillColor(...RED_DARK);
-    pdf.roundedRect(rightX - 70, y, 70, 18, 4, 4, "F");
-    pdf.setTextColor(255, 255, 255);
-    pdf.text(String(t.pnr), rightX - 10, y + 12, { align: "right" });
-
-    y += 30;
+    y += 12;
 
     // ===== NGÀY SỬ DỤNG / Giá
+    pdf.setFontSize(10);
     pdf.setTextColor(...RED_LABEL);
     pdf.setFont("Roboto", "normal");
-    pdf.setFontSize(7);
     pdf.text("Ngày sử dụng/ Use date", leftX, y);
-
-    pdf.setFontSize(7);
     if (t.publicPrice) pdf.text("Giá/Price", rightX - 67, y);
 
     y += 10;
@@ -232,6 +203,58 @@ export const downloadTicketPDF = async (
       y
     );
     if (t.publicPrice) pdf.text(isFOCTicket ? "0 ₫" : formatVND(t.publicPrice), rightX - 67, y);
+
+    // ===== RES NO =====
+    if (t.reservationNo) {
+      pdf.setFontSize(10);
+      y += 14;
+      pdf.setTextColor(...RED_LABEL);
+      pdf.text("Mã đặt chỗ/Res No:", leftX, y);
+      pdf.setTextColor(...TEXT_DARK);
+      pdf.text(t.reservationNo, leftX + 66, y);
+    }
+
+    pdf.setFontSize(13);
+
+    // ===== FLOOR =====
+    if (t.floorName) {
+      y += 14;
+      pdf.setTextColor(...RED_LABEL);
+      pdf.text("Tầng/Floor:", leftX, y);
+      pdf.setTextColor(...TEXT_DARK);
+      pdf.text(t.floorName, leftX + 52, y);
+    }
+    // ===== ZONE =====
+    if (t.secName) {
+      y += 14;
+      pdf.setTextColor(...RED_LABEL);
+      pdf.text("Zone: ", leftX, y);
+      pdf.setTextColor(...TEXT_DARK);
+      pdf.text(t.secName, leftX + 27, y);
+    }
+
+    // ===== TABLE =====
+    if (t.tableNum) {
+      y += 14;
+      pdf.setTextColor(...RED_LABEL);
+      pdf.text("Bàn/Table:", leftX, y);
+      pdf.setTextColor(...TEXT_DARK);
+      pdf.text(t.tableNum + "", leftX + 49, y);
+    }
+
+    // Nhà Hàng
+    if (t.restaurantName) {
+      y += 12;
+      pdf.setTextColor(...RED_LABEL);
+      pdf.setFontSize(10);
+      pdf.setFont("Roboto", "normal");
+      pdf.text("Khu vực/Restaurant:", leftX, y);
+
+      pdf.setFontSize(11);
+      pdf.setTextColor(...TEXT_DARK);
+      pdf.setFont("Roboto", "bold");
+      pdf.text(t.restaurantName, leftX + 71, y, { align: "left" });
+    }
 
     y += 10;
 
@@ -273,7 +296,32 @@ export const downloadTicketPDF = async (
       align: "center",
     });
 
-    y += qrBoxH + 18;
+    y += qrBoxH + 16;
+
+    // ===== MÃ ĐƠN (trái) / ORDER (phải) =====
+
+    pdf.setTextColor(...RED_LABEL);
+    pdf.setFont("Roboto", "normal");
+    pdf.setFontSize(7);
+    pdf.text("MÃ ĐƠN", leftX, y);
+    pdf.text("MÃ BOOKING", rightX - 40, y, { align: "right" });
+
+    y += 6;
+
+    pdf.setFont("Roboto", "bold");
+    pdf.setFillColor(...RED_DARK);
+    pdf.setTextColor(255, 255, 255);
+    pdf.setFontSize(10);
+
+    pdf.roundedRect(leftX, y, 90, 18, 4, 4, "F");
+    pdf.text(String(t.orderCode), leftX + 45, y + 12, { align: "center" });
+
+    pdf.setFillColor(...RED_DARK);
+    pdf.roundedRect(rightX - 70, y, 70, 18, 4, 4, "F");
+    pdf.setTextColor(255, 255, 255);
+    pdf.text(String(t.pnr), rightX - 10, y + 12, { align: "right" });
+
+    y += 30;
 
     // ===== HƯỚNG DẪN / INSTRUCTIONS =====
     pdf.setTextColor(...RED_LABEL);
@@ -290,7 +338,7 @@ export const downloadTicketPDF = async (
         pdf.setFontSize(8);
         pdf.setLineHeightFactor(1.5);
         texts?.forEach((g: string, index: number) => {
-          const lines = pdf.splitTextToSize(`- ${g}`, PAGE_W - 36);
+          const lines = pdf.splitTextToSize(`${g}`, PAGE_W - 36);
           pdf.text(lines, 18, y);
           const dimensions = pdf.getTextDimensions(lines);
           y += dimensions.h + 5;
@@ -378,11 +426,18 @@ export const rebuildDataTicket = (
         orderId,
         date_use,
         pnr: finalList.pnr,
+
         publicPrice: ticketItemSelect?.publicPrice || 0,
         siteName: ticketItemSelect?.siteName || "",
         restaurantName: ticketItemSelect?.restaurantName,
         personType: ticketItemSelect?.personType,
         time: ticketItemSelect?.time,
+        showTime: ticketItemSelect?.showTime,
+        reservationNo: ticketChild.reservationNo,
+        secNum: ticketChild.secNum,
+        secName: ticketChild.secName,
+        tableNum: ticketChild.tableNum,
+        floorName: ticketChild.floorName,
       };
     })
   );

@@ -1,0 +1,15 @@
+{
+  "ticketList": "Danh sách vé",
+  "usageDate": "Ngày sử dụng",
+  "quantity": "Số lượng",
+  "amount": "Số tiền",
+  "totalAmount": "Tổng tiền",
+  "bookingSuccess": "Đặt vé thành công",
+  "bookingDate": "Ngày đặt vé",
+  "bookingCode": "Mã đặt vé",
+  "depositAmount": "Tiền cọc",
+  "remainingAmount": "Còn lại",
+  "ticketPickupAtCounter": "Nhận vé tại quầy",
+  "payment": "Thanh toán",
+  "explore": "Khám phá"
+}

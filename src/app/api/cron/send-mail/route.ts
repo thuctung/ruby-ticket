@@ -73,7 +73,6 @@ export async function GET(req: Request) {
           })
           .eq("id", mail.id);
 
-        await supabaseAdmin.from(DB_TABLE_NAME.TICKETS).delete().eq("orderId", mail.order_id);
         successCount++;
       } catch (error) {
         failedCount++;

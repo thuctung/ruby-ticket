@@ -13,6 +13,8 @@ export type ClientOrderItem = {
   paymentCode: string;
   orderCode: string;
   paymentType: PaymentMethodId;
+  need_payment: number;
+  in_system: boolean;
 };
 
 export type CustomerOrderType = {

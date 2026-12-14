@@ -76,5 +76,18 @@ export const styleBtnPayment = ` w-full mt-5 rounded-xl
   disabled:text-white/80 disabled:shadow-none
   disabled:hover:brightness-100 disabled:active:scale-100`;
 
+export const styleBtnDeposit = `w-full mt-5 rounded-xl
+  bg-gradient-to-r from-[#f59e0b] via-[#ea8a04] to-[#d97706]
+  px-3 py-3 font-semibold text-white
+  shadow-md shadow-amber-500/30
+  transition-all duration-300
+  hover:brightness-110 hover:shadow-lg hover:shadow-amber-500/40
+  active:scale-[0.98]
+  focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300/60
+  disabled:cursor-not-allowed
+  disabled:from-gray-300 disabled:via-gray-300 disabled:to-gray-300
+  disabled:text-white/80 disabled:shadow-none
+  disabled:hover:brightness-100 disabled:active:scale-100`;
+
 export const toMapProductsByCode = <T extends { code: string }>(list: T[] = []): Map<string, T> =>
   new Map(list.map((item) => [item.code, item]));

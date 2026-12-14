@@ -13,6 +13,7 @@
   "empty_ticket": "선택한 티켓이 없습니다.",
   "total": "총 결제 금액",
   "create_order": "주문하기",
+  "deposit_ticket": "티켓 예약금",
   "add_to_cart": "추가",
   "learn_more": "자세히 알아보기",
   "ticket_multiple": "티켓은 다음 수량의 배수로 구매해야 합니다",

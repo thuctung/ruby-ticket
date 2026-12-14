@@ -99,7 +99,6 @@ export type TicketResultQRType = {
   ticketNumber: string;
   validDateFrom: string;
   validDateTo: string;
-  status: string;
   verifyCode: string;
   orderCode: string;
   orderId: string;
@@ -110,6 +109,13 @@ export type TicketResultQRType = {
   siteName: string;
   personType: string;
   time: string;
+  status: string;
+  floorName: string;
+  tableNum: string;
+  secName: string;
+  secNum: number;
+  reservationNo: string;
+  showTime?: string;
 };
 
 export type PromotionType = {
@@ -199,6 +205,7 @@ export interface ProductBanaType {
   category?: string;
   min_quantity?: number;
   pinalPrice?: number;
+  showTime?: string;
 }
 
 export type ProductSubmitType = {
@@ -215,6 +222,7 @@ export type ProductSubmitType = {
   personType: string;
   restaurantName?: string;
   time: string;
+  showTime?: string;
 };
 
 export type SubmitSelectTicket = {
@@ -231,11 +239,16 @@ export type SubmitSelectTicket = {
 };
 
 export type TicketInItemType = {
-  status: string;
   ticketNumber: string;
   validDateFrom: string;
   validDateTo: string;
   verifyCode: string;
+  status: string;
+  floorName: string;
+  tableNum: string;
+  secName: string;
+  secNum: number;
+  reservationNo: string;
 };
 
 export type TicketItemReponseType = {
