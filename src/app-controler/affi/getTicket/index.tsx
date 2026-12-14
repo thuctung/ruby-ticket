@@ -135,6 +135,70 @@ export default function GetTicketPageControler() {
   };
 
   const handleBuyTicketAff = async (values: SubmitSelectTicket) => {
+    await downloadTicketPDF(
+      [
+        {
+          productName: "TRẺ EM_VÉ SUN BAVARIA MAGIC",
+          productCode: "27C031C5-66BB-705F-31B2-019ADD497AF8",
+          siteCode: "HTI",
+          unitPrice: 500000,
+          productGroup: "30999006",
+          isFaceIdRequired: "0",
+          ticketNumber: "M00NP5HDS04OO0",
+          validDateFrom: "2026-12-14 00:00",
+          validDateTo: "2026-12-31 00:00",
+          status: "Active",
+          verifyCode: "",
+          orderCode: "0010162591",
+          orderId: "2ded791b-e3b5-4632-bcab-9d46d2ecd50b",
+          date_use: "14-12-2026",
+          pnr: "BNERTKV11E",
+          publicPrice: 600000,
+          siteName: "Sun World Hòn Thơm",
+          restaurantName: "Nhà hàng Bavaria",
+          personType: "CHILD",
+          time: "00:00-23:59",
+          showTime: "17:00~22:00",
+          reservationNo: "1583617539",
+          secNum: 2001,
+          secName: "B2",
+          tableNum: "361",
+          floorName: "Khu vực ngoài trời",
+        },
+        {
+          productName: "TRẺ EM_VÉ SUN BAVARIA MAGIC",
+          productCode: "27C031C5-66BB-705F-31B2-019ADD497AF8",
+          siteCode: "HTI",
+          unitPrice: 500000,
+          productGroup: "30999006",
+          isFaceIdRequired: "0",
+          ticketNumber: "M00NP5HDS04OY0",
+          validDateFrom: "2026-12-14 00:00",
+          validDateTo: "2026-12-31 00:00",
+          status: "Active",
+          verifyCode: "",
+          orderCode: "0010162591",
+          orderId: "2ded791b-e3b5-4632-bcab-9d46d2ecd50b",
+          date_use: "14-12-2026",
+          pnr: "BNERTKV11E",
+          publicPrice: 600000,
+          siteName: "Sun World Hòn Thơm",
+          restaurantName: "Nhà hàng Bavaria",
+          personType: "CHILD",
+          time: "00:00-23:59",
+          showTime: "17:00~22:00",
+          reservationNo: "1583617539",
+          secNum: 2001,
+          secName: "B2",
+          tableNum: "361",
+          floorName: "Khu vực ngoài trời",
+        },
+      ],
+      []
+    );
+
+    return;
+
     const validByTicket = await handleValidBeforeByTicket(values);
 
     if (validByTicket) {

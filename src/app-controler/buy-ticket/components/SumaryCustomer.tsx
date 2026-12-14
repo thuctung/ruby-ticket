@@ -129,14 +129,14 @@ export default function SummaryCustomer({ siteName }: OrderSummaryProps) {
         >
           {t("buyticket.create_order")}
         </button>
-        <button
+        {/* <button
           onClick={moveToReservation}
           disabled={listProduct?.length === 0}
           type="button"
           className={styleBtnDeposit}
         >
           {t("buyticket.deposit_ticket")}
-        </button>
+        </button> */}
       </div>
     </aside>
   );

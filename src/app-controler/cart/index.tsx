@@ -175,7 +175,6 @@ export default function CartController({
     const in_system = currentSite?.in_system || false;
     const thirdPartyNum = generateThirdPartyCode(in_system);
     const { email, phone, fullname } = customerInfo;
-    debugger;
     let passProcess = true;
     let dataOrderSunWorld: TicketReponseType | any = {};
     let site_code = formData.site_code || currentSite?.code || "";
@@ -198,6 +197,7 @@ export default function CartController({
         restaurantName: item.product?.restaurantName || "",
         personType: item.product.personType,
         time: `${item.product.openTime || ""}-${item.product.closeTime || ""}`,
+        showTime: item.product.showTime,
       };
       return itemSubmit;
     });

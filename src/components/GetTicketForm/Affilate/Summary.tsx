@@ -153,7 +153,7 @@ export default function OrderAffSummary({
         </div>
 
         <button
-          disabled={totalTickets === 0 || loading}
+          // disabled={totalTickets === 0 || loading}
           onClick={onBuyTicket}
           className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-red-600 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-[#a8242a] disabled:cursor-not-allowed disabled:bg-gray-300"
         >
