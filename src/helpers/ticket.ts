@@ -378,11 +378,18 @@ export const rebuildDataTicket = (
         orderId,
         date_use,
         pnr: finalList.pnr,
+
         publicPrice: ticketItemSelect?.publicPrice || 0,
         siteName: ticketItemSelect?.siteName || "",
         restaurantName: ticketItemSelect?.restaurantName,
         personType: ticketItemSelect?.personType,
         time: ticketItemSelect?.time,
+        showTime: ticketItemSelect?.showTime,
+        reservationNo: ticketChild.reservationNo,
+        secNum: ticketChild.secNum,
+        secName: ticketChild.secName,
+        tableNum: ticketChild.tableNum,
+        floorName: ticketChild.floorName,
       };
     })
   );

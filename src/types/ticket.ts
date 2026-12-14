@@ -215,6 +215,7 @@ export type ProductSubmitType = {
   personType: string;
   restaurantName?: string;
   time: string;
+  showTime?: string;
 };
 
 export type SubmitSelectTicket = {
@@ -231,11 +232,16 @@ export type SubmitSelectTicket = {
 };
 
 export type TicketInItemType = {
-  status: string;
   ticketNumber: string;
   validDateFrom: string;
   validDateTo: string;
   verifyCode: string;
+  status: string;
+  floorName: string;
+  tableNum: string;
+  secName: string;
+  secNum: number;
+  reservationNo: string;
 };
 
 export type TicketItemReponseType = {
