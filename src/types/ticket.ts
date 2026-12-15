@@ -157,12 +157,13 @@ export type TicketSubmitAgentType = {
 
 export type ParamCreateTicketAgentType = {
   user_id: string;
-  items: TicketSubmitAgentType[];
+  products: ProductSubmitType[];
   total_amount: number;
   date_use: string;
   email: string;
   side_code: string;
   thirdPartyNumber: string;
+  in_system: boolean;
 };
 
 export type TicketTypeLocation = {
