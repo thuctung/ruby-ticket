@@ -192,6 +192,7 @@ export default function CartController({
         usageDateTo: item.product?.pricePolicy?.validDateTo || "",
         performanceId: item.product?.performances?.[0]?.performanceId || "",
         productsName: item.product.name,
+        price: item.product.pinalPrice || 0,
         publicPrice: item.product.publicPrice,
         unitPrice: item.product.pinalPrice || 0,
         restaurantName: item.product?.restaurantName || "",

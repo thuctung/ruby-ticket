@@ -158,6 +158,7 @@ export default function GetTicketForm({
         usageDateTo: item?.pricePolicy?.validDateTo || "",
         performanceId: item?.performances?.[0]?.performanceId || "",
         productsName: item.name,
+        price: priceSell,
         publicPrice: publicPrice,
         unitPrice: priceSell,
         restaurantName: item?.restaurantName || "",

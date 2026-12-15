@@ -217,6 +217,7 @@ export type ProductSubmitType = {
   usageDateTo: string;
   performanceId: string;
   productsName: string;
+  price: number;
   unitPrice: number;
   publicPrice: number;
   siteName: string;
