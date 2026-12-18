@@ -43,8 +43,9 @@ export const addMoneyForStaff = async (
 ) => {
   setGlobalLoading(true);
   try {
-    const response = await api.post(ADD_MONEY_FOR_STAFF, { amount, user_id, payment_code });
-    return response;
+    const { data } = await api.post(ADD_MONEY_FOR_STAFF, { amount, user_id, payment_code });
+    console.log("data", data);
+    return data;
   } catch (err: any) {
     setToastMessage(err.response?.data?.error || err.message || "Lỗi khi tải danh sách");
   } finally {

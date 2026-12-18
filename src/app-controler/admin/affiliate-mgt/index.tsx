@@ -112,10 +112,12 @@ export default function AffiliateMgt() {
 
   const handleAddMoneyStaff = async (amount: number) => {
     if (!userAddMoney) return;
-    const codeAddMoney = getCodeTopup(TYPE_TRANSFER.STAFF);
-    await addMoneyForStaff(amount, userAddMoney.user_id, codeAddMoney);
-    toast.success("Nạp tiền thành công");
-    handleGetListAff();
+    const codeAddMoney = `Admin cập nhật ${getCodeTopup(TYPE_TRANSFER.STAFF)}`;
+    const { data } = await addMoneyForStaff(amount, userAddMoney.user_id, codeAddMoney);
+    if (data) {
+      toast.success("Cập nhật số dư thành công");
+      handleGetListAff();
+    }
   };
 
   useEffect(() => {
@@ -215,12 +217,11 @@ export default function AffiliateMgt() {
       key: "action",
       title: "",
       align: "center",
-      render: (row) =>
-        row.agent_level === ROLES.STAFF ? (
-          <Button size="sm" variant="destructive" onClick={() => openAddMoney(row)}>
-            Nạp tiền
-          </Button>
-        ) : null,
+      render: (row) => (
+        <Button size="sm" variant="default" onClick={() => openAddMoney(row)}>
+          Sửa số dư
+        </Button>
+      ),
     },
   ];
 

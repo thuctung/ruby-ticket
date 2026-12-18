@@ -19,7 +19,7 @@ export const columnsTopupAffHistory: TableColumn<TopupHistoryResponseType>[] = [
   },
   {
     key: "payment_code",
-    title: "Mã nạp",
+    title: "Nội dung",
     render: (row) => row.payment_code,
     align: "center",
   },

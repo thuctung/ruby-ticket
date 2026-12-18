@@ -13,7 +13,6 @@ export async function POST(request: Request) {
     payment_code,
     real_amount: amount,
   });
-
   await supabaseAdmin.rpc(DB_TABLE_NAME.FUNC_AFF_ADD_MONEY, {
     amount_to_add: amount,
     payment_code_transf: payment_code,

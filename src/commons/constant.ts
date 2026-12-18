@@ -16,7 +16,7 @@ export const ROLES = {
   AFFILIATE: "AFFILATE",
   ADMIN: "ADMIN",
   REGISTER: "REGISTER",
-  STAFF: "nhanviencongty",
+  STAFF: "staff",
 };
 
 export const STATUS_COMMON_TYPE = {

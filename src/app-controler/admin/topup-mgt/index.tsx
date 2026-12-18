@@ -50,7 +50,7 @@ export default function TopupMgtControl() {
     },
     {
       key: "payment_code",
-      title: "Mã nạp",
+      title: "Nội dung",
     },
     {
       key: "status",
