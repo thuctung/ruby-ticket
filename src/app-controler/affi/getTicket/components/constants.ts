@@ -269,6 +269,71 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
     }
     case SITE_CODES.BANAHILL: {
       switch (productCode) {
+        case "6AEB6647-8C62-2184-2383-019FFE80D162": {
+          return [
+            "- KHÁCH từ 18 đến 25 tuổi (năm sinh từ 2009 đến năm 2002). Xuất trình giấy tờ tùy thân bản gốc có ảnh để xác minh năm sinh/GUESTS aged 18 to 25 years old (born between 2009 and 2002). Guests must present an original photo ID for age verification.",
+            "- CÁP TREO KHỨ HỒI: sử dụng 1 lần trong thời gian hiệu lực trên vé./ROUND-TRIP CABLE CAR : Valid for one-time use within the validity period printed on the ticket.",
+            "- Trường hợp khách có nhu cầu sử dụng vé trong 03 ngày vui lòng đến Phòng Vé lấy face ID trước khi sử dụng lần đầu./ If guests wish to use the ticket for 3 days, please visit the Ticket Counter to register Face ID before the first use.",
+            "- Lưu ý: Xe buýt miễn phí đón tại các điểm cố định và yêu cầu đặt chỗ trước./Note: The complimentary shuttle bus operates from designated pick-up points and requires advance reservation.",
+          ];
+        }
+        case "E2300E78-815E-EDD6-48AD-01954640B753": {
+          return [
+            "-  Đối tượng: KHÁCH THƯỜNG TRÚ ĐÀ NẴNG (bao gồm: Đà Nẵng + Quảng Nam) cao trên 1m40. Xuất trình giấy tờ tùy thân có ảnh, bản gốc để qua cổng kiểm soát vé/Eligible guests: PERMANENT RESIDENTS OF DA NANG (Includes: Da Nang + Quang Nam) over 1.4m tall. Must present original photo ID at the ticket control gate.",
+            "- Vé cáp treo khứ hồi sử dụng 1 lần trong thời gian hiệu lực in trên vé./ ROUND-TRIP CABLE CAR: Valid for one-time use within the validity period printed on the ticket.",
+            "- Trường hợp khách có nhu cầu sử dụng vé trong 03 ngày vui lòng đến Phòng Vé lấy face ID trước khi sử dụng lần đầu./ If guests wish to use the ticket for 3 days, please visit the Ticket Counter to register Face ID before the first use.",
+            "- Lưu ý: Xe buýt miễn phí đón tại các điểm cố định và yêu cầu đặt chỗ trước./ Note: The complimentary shuttle bus operates from designated pick-up points and requires advance reservation.",
+          ];
+        }
+        case "192F4C0F-9CFC-D37D-375E-01A2BD359F02": {
+          return [
+            "- KHÁCH từ 18 đến 25 tuổi (năm sinh từ 2009 đến năm 2002). Xuất trình giấy tờ tùy thân bản gốc có ảnh để xác minh năm sinh/ GUESTS aged 18 to 25 years old (born between 2009 and 2002). Guests must present an original photo ID for age verification",
+            "- Bao gồm: CÁP TREO KHỨ HỒI + DỊCH VỤ ẨM THỰC 450K (Buffet, A la carte, Food court...)/Includes: ROUND-TRIP CABLE CAR + VND 450,000 F&B VOUCHER (Buffet, À la carte, Food Court, etc.)",
+            "(Cáp treo sử dụng 1 lần trong thời gian hiệu lực in trên vé.Trường hợp khách có nhu cầu sử dụng vé trong 03 ngày vui lòng đến Phòng Vé lấy face ID trước khi sử dụng lần đầu.)/( Cable car service can be used once within the ticket's validity period.For tickets valid for 3 days, guests must visit the Ticket Office to register their Face ID before first use.)",
+          ];
+        }
+        case "2E4D66A6-81A6-53E1-3736-01A2BD35993D": {
+          return [
+            "- TRẺ EM NGOẠI TỈNH/QUỐC TẾ từ 1.0m-1.4m./ CHILDREN OF NON-LOCAL / INTERNATIONAL GUESTS, 1.00m–1.40m.",
+            "- Bao gồm: CÁP TREO KHỨ HỒI + DỊCH VỤ ẨM THỰC 450K (Buffet, A la carte, Food court...)/Includes: ROUND-TRIP CABLE CAR + VND 450,000 F&B VOUCHER (Buffet, À la carte, Food Court, etc.)",
+            "(Cáp treo sử dụng 1 lần trong thời gian hiệu lực in trên vé.Trường hợp khách có nhu cầu sử dụng vé trong 03 ngày vui lòng đến Phòng Vé lấy face ID trước khi sử dụng lần đầu.)/( Cable car service can be used once within the ticket's validity period.For tickets valid for 3 days, guests must visit the Ticket Office to register their Face ID before first use.)",
+          ];
+        }
+        case "A5491E41-2E83-B8F6-370E-01A2BD3593E3": {
+          return [
+            "- KHÁCH CAO TUỔI NGOẠI TỈNH/QUỐC TẾ (từ 70 tuổi trở lên). Xuất trình giấy tờ tùy thân có ảnh, bản gốc để qua cổng kiểm soát vé./ELDERLY NON-LOCAL / INTERNATIONAL GUESTS aged 70 and above. Must present an original photo ID at the ticket control gate",
+            "- Bao gồm: CÁP TREO KHỨ HỒI + DỊCH VỤ ẨM THỰC 450K (Buffet, A la carte, Food court...)/Includes: ROUND-TRIP CABLE CAR + VND 450,000 F&B VOUCHER (Buffet, À la carte, Food Court, etc.)",
+            "(Cáp treo sử dụng 1 lần trong thời gian hiệu lực in trên vé.Trường hợp khách có nhu cầu sử dụng vé trong 03 ngày vui lòng đến Phòng Vé lấy face ID trước khi sử dụng lần đầu.)/( Cable car service can be used once within the ticket's validity period.For tickets valid for 3 days, guests must visit the Ticket Office to register their Face ID before first use.)",
+          ];
+        }
+        case "0DE584C6-EEAD-2C17-36E6-01A2BD358E63": {
+          return [
+            "- Đối tượng: KHÁCH NGOẠI TỈNH/QUỐC TẾ cao trên 1m40",
+            "- Bao gồm: CÁP TREO KHỨ HỒI + DỊCH VỤ ẨM THỰC 450K (Buffet, A la carte, Food court...)/Includes: ROUND-TRIP CABLE CAR + VND 450,000 F&B VOUCHER (Buffet, À la carte, Food Court, etc.)",
+            "(Cáp treo sử dụng 1 lần trong thời gian hiệu lực in trên vé.Trường hợp khách có nhu cầu sử dụng vé trong 03 ngày vui lòng đến Phòng Vé lấy face ID trước khi sử dụng lần đầu.)/( Cable car service can be used once within the ticket's validity period.For tickets valid for 3 days, guests must visit the Ticket Office to register their Face ID before first use.)",
+          ];
+        }
+        case "7041D55C-A087-E6DD-36BE-01A2BD3588A3": {
+          return [
+            "- Đối tượng: TRẺ EM THƯỜNG TRÚ ĐÀ NẴNG từ 1.0m-1.4m. Xuất trình hộ khẩu/giấy khai sinh/thẻ học sinh/giấy tờ tùy thân có ảnh, bản gốc để qua cổng kiểm soát vé/Eligible for children who are Da Nang permanent residents and 1.0m–1.4m. Please present an original household registration book, birth certificate, student ID or photo ID for ticket verification at the entrance.",
+            "- Bao gồm: CÁP TREO KHỨ HỒI + DỊCH VỤ ẨM THỰC 450K (Buffet, A la carte, Food court...)/Includes: ROUND-TRIP CABLE CAR + VND 450,000 F&B VOUCHER (Buffet, À la carte, Food Court, etc.)",
+            "(Cáp treo sử dụng 1 lần trong thời gian hiệu lực in trên vé.Trường hợp khách có nhu cầu sử dụng vé trong 03 ngày vui lòng đến Phòng Vé lấy face ID trước khi sử dụng lần đầu.)/( Cable car service can be used once within the ticket's validity period.For tickets valid for 3 days, guests must visit the Ticket Office to register their Face ID before first use.)",
+          ];
+        }
+        case "1075646C-58CB-6326-3696-01A2BD358322": {
+          return [
+            "- Đối tượng: KHÁCH CAO TUỔI THƯỜNG TRÚ ĐÀ NẴNG từ 70 tuổi trở lên. Xuất trình giấy tờ tùy thân có ảnh, bản gốc để qua cổng kiểm soát vé./Eligible for Da Nang permanent residents aged 70 and above. Please present an original photo ID for ticket verification at the entrance",
+            "- Bao gồm: CÁP TREO KHỨ HỒI + DỊCH VỤ ẨM THỰC 450K (Buffet, A la carte, Food court...)/Includes: ROUND-TRIP CABLE CAR + VND 450,000 F&B VOUCHER (Buffet, À la carte, Food Court, etc.)",
+            "(Cáp treo sử dụng 1 lần trong thời gian hiệu lực in trên vé.Trường hợp khách có nhu cầu sử dụng vé trong 03 ngày vui lòng đến Phòng Vé lấy face ID trước khi sử dụng lần đầu.)/( Cable car service can be used once within the ticket's validity period.For tickets valid for 3 days, guests must visit the Ticket Office to register their Face ID before first use.)",
+          ];
+        }
+        case "18DF8F9A-F82A-8B0A-366E-01A2BD357D2C": {
+          return [
+            "- Đối tượng: KHÁCH THƯỜNG TRÚ ĐÀ NẴNG cao trên 1m40. Xuất trình giấy tờ tùy thân có ảnh, bản gốc để qua cổng kiểm soát vé./Eligible for Da Nang permanent residents over 1.4m. Present an original photo ID for ticket verification at the entrance.",
+            "- Bao gồm: CÁP TREO KHỨ HỒI + DỊCH VỤ ẨM THỰC 450K (Buffet, A la carte, Food court...)/Includes: ROUND-TRIP CABLE CAR + VND 450,000 F&B VOUCHER (Buffet, À la carte, Food Court, etc.)",
+            "(Cáp treo sử dụng 1 lần trong thời gian hiệu lực in trên vé.Trường hợp khách có nhu cầu sử dụng vé trong 03 ngày vui lòng đến Phòng Vé lấy face ID trước khi sử dụng lần đầu.)/( Cable car service can be used once within the ticket's validity period.For tickets valid for 3 days, guests must visit the Ticket Office to register their Face ID before first use.)",
+          ];
+        }
         case "8F6DC61C-99C9-FCFD-4824-0195373FFD4B": {
           return [
             "- Đối tượng: KHÁCH THƯỜNG TRÚ ĐÀ NẴNG (bao gồm: Đà Nẵng + Quảng Nam) cao trên 1m40. Xuất trình giấy tờ tùy thân có ảnh, bản gốc để qua cổng kiểm soát vé./Eligible guests: PERMANENT RESIDENTS OF DA NANG (Includes: Da Nang + Quang Nam) over 1m40 tall. Must present original photo ID at the ticket control gate.",
@@ -339,6 +404,7 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Đối tượng: KHÁCH CAO TUỔI THƯỜNG TRÚ ĐÀ NẴNG (Đà Nẵng + Quảng Nam) (từ 70 tuổi trở lên). Xuất trình giấy tờ tùy thân có ảnh, bản gốc để qua cổng kiểm soát vé./Eligible guests: ELDERLY RESIDENTS OF DA NANG (over 70 years old). Must present original photo ID at the ticket control gate.",
             "- Vé cáp treo khứ hồi sử dụng 1 lần trong thời gian hiệu lực in trên vé./ROUND-TRIP CABLE CAR: Valid for one-time use within the validity period printed on the ticket.",
             "- Trường hợp khách hàng có nhu cầu sử dụng vé trong 03 ngày, vui lòng liên hệ Phòng Vé trong ngày sử dụng đầu tiên để được hỗ trợ./In case guests wish to use the ticket for 03 days, please contact the Ticket Counter on the first day of use for support.",
+            " - Lưu ý: Xe buýt miễn phí đón tại các điểm cố định và yêu cầu đặt chỗ trước./ Note: The complimentary shuttle bus operates from designated pick-up points and requires advance reservation.",
           ];
         }
 
@@ -347,6 +413,7 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Đối tượng: TRẺ EM THƯỜNG TRÚ ĐÀ NẴNG từ 1m00-1m40. Xuất trình hộ khẩu/giấy khai sinh/thẻ học sinh/giấy tờ tùy thân có ảnh, bản gốc để qua cổng kiểm soát vé./Eligible guests: CHILDREN PERMANENTLY RESIDING IN DA NANG 1.00m-1.40m. Must present household registration/birth certificate/student card/original photo ID at the ticket control gate.",
             "- Vé cáp treo khứ hồi sử dụng 1 lần trong thời gian hiệu lực in trên vé./ROUND-TRIP CABLE CAR: Valid for one-time use within the validity period printed on the ticket.",
             "- Trường hợp khách hàng có nhu cầu sử dụng vé trong 03 ngày, vui lòng liên hệ Phòng Vé trong ngày sử dụng đầu tiên để được hỗ trợ./In case guests wish to use the ticket for 03 days, please contact the Ticket Counter on the first day of use for support.",
+            " - Lưu ý: Xe buýt miễn phí đón tại các điểm cố định và yêu cầu đặt chỗ trước./ Note: The complimentary shuttle bus operates from designated pick-up points and requires advance reservation.",
           ];
         }
 
@@ -409,6 +476,7 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Đối tượng: KHÁCH NGOẠI TỈNH/QUỐC TẾ cao trên 1m40 bao gồm:/Eligible guests: NON-LOCAL/INTERNATIONAL VISITORS over 1.40m tall includes:",
             "  + CÁP TREO KHỨ HỒI: sử dụng 1 lần trong thời gian hiệu lực in trên vé./+ROUND-TRIP CABLE CAR: Valid for one-time use within the validity period printed on the ticket.",
             "- Trường hợp khách hàng có nhu cầu sử dụng vé trong 03 ngày, vui lòng liên hệ Phòng Vé trong ngày sử dụng đầu tiên để được hỗ trợ./In case guests wish to use the ticket for 03 days, please contact the Ticket Counter on the first day of use for support.",
+            "-  Lưu ý: Xe buýt miễn phí đón tại các điểm cố định và yêu cầu đặt chỗ trước./Note: The complimentary shuttle bus operates from designated pick-up points and requires advance reservation.",
           ];
         }
 
@@ -417,6 +485,7 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Đối tượng: KHÁCH CAO TUỔI NGOẠI TỈNH/QUỐC TẾ (từ 70 tuổi trở lên). Xuất trình giấy tờ tùy thân có ảnh, bản gốc để qua cổng kiểm soát vé./Eligible guests: ELDERLY NON-LOCAL/INTERNATIONAL VISITORS (over 70 years old). Must present original photo ID at the ticket control gate",
             "+ CÁP TREO KHỨ HỒI: sử dụng 1 lần trong thời gian hiệu lực in trên vé./+ROUND-TRIP CABLE CAR: Valid for one-time use within the validity period printed on the ticket.",
             "- Trường hợp khách hàng có nhu cầu sử dụng vé trong 03 ngày, vui lòng liên hệ Phòng Vé trong ngày sử dụng đầu tiên để được hỗ trợ./In case guests wish to use the ticket for 03 days, please contact the Ticket Counter on the first day of use for support.",
+            "-  Lưu ý: Xe buýt miễn phí đón tại các điểm cố định và yêu cầu đặt chỗ trước./Note: The complimentary shuttle bus operates from designated pick-up points and requires advance reservation.",
           ];
         }
 
@@ -426,6 +495,7 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "  + CÁP TREO KHỨ HỒI: sử dụng 1 lần trong thời gian hiệu lực in trên vé./+ROUND-TRIP CABLE CAR: Valid for one-time use within the validity period printed on the ticket.",
             "- Trường hợp khách hàng có nhu cầu sử dụng vé trong 03 ngày, vui lòng liên hệ Phòng Vé trong ngày sử dụng đầu tiên để được hỗ trợ./In case guests wish to use the ticket for 03 days, please contact the Ticket Counter on the first day of use for support.",
             "- Vé không bao gồm: Bảo Tàng Ánh Sáng, Hầm Rượu Debay, Trò chơi Máng trượt, Phim 10D, Trò chơi leo núi và Trò chơi có thưởng./+NOT include: Light Museum, Debay Wine Cellar, Alpine Coaster, 10D Cinema,Climbing games, and prize-winning games",
+            "-  Lưu ý: Xe buýt miễn phí đón tại các điểm cố định và yêu cầu đặt chỗ trước./Note: The complimentary shuttle bus operates from designated pick-up points and requires advance reservation.",
           ];
         }
 
@@ -718,8 +788,8 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Lối ưu tiên vào nhà hàng buffet/Priority entry to the buffet restaurant.",
             "- Miễn phí xem show After Glow cho khách từ 18 tuổi trở lên (không bao gồm ẩm thực). Địa điểm: Nhà hàng Beer Plaza/Free admission to the After Glow show for guests aged 18+ (excluding F&B).Location: Beer Plaza Restaurant",
             "- Giờ diễn show: 13:30-14:00 và 18:30-19:00/Show time: 1:30pm-2:00pm and 6:30pm-7:00 pm",
-            "- Giờ cao điểm: Chiều đi từ 9:00-11:30/ Chiều về từ 15:00-16:30/BRING YOUR WOW PASS TO THE TICKET COUNTER TO EXCHANGE OUR PRIORITY BRACELET BEFORE USE.",
-            "- MANG VÉ WOW PASS TỚI QUẦY VÉ ĐỂ ĐỔI VÒNG TAY ƯU TIÊN TRƯỚC KHI SỬ DỤNG./",
+            "- Giờ cao điểm: Chiều đi từ 9:00-11:30/ Chiều về từ 15:00-16:30",
+            "- MANG VÉ WOW PASS TỚI QUẦY VÉ ĐỂ ĐỔI VÒNG TAY ƯU TIÊN TRƯỚC KHI SỬ DỤNG./BRING YOUR WOW PASS TO THE TICKET COUNTER TO EXCHANGE OUR PRIORITY BRACELET BEFORE USE.",
           ];
         }
 
@@ -751,22 +821,18 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Vé MÁNG TRƯỢT 1 LƯỢT GIỜ CAO ĐIỂM:/PEAK HOUR SINGLE ALPINE COASTER TICKET:",
             "- Được sử dụng bất cứ giờ nào trong ngày từ 8h30-17h30/Valid for use at any time during the day from 8:30 AM to 5:30 PM.",
             "- Chỉ được chơi 1 lượt/Valid for one ride only.",
-            "- Quy định trẻ em đối với trò chơi Máng trượt:/Children under 120cm: Not permitted;120cm–140cm: Free with adult 18+",
-            "- Dưới 120cm: Không được tham gia trò chơi/Operating hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
-            "- Từ 120cm 140cm: Miễn phí tham gia trò chơi cùng người lớn trên 18 tuổi/",
-            "- Thời gian vận hành trò chơi: 8h30 17h30 có thể thay đổi tùy theo tình hình thời tiết./",
+            "- Trẻ dưới 110cm: Không tham gia; 110–140cm: Miễn phí khi đi cùng người lớn 18+/ Children under 110cm: Not permitted; 110–140cm: Free with an adult aged 18+.",
+            "- Thời gian vận hành trò chơi: 8h30 17h30 có thể thay đổi tùy theo tình hình thời tiết./Operating hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
           ];
         }
 
         case "91C1D389-541D-DB6A-6243-019B58D9D0B0": {
           return [
             "- Vé MÁNG TRƯỢT 2 LƯỢT GIỜ CAO ĐIỂM:/PEAK HOUR – DOUBLE RIDE ALPINE COASTER TICKET:",
-            "- Được sử dụng bất cứ giờ nào trong ngày từ 8h30-17h30/Valid for use at any time during the day from 8:30 AM to 5:30 PM.",
+            "- Được sử dụng bất cứ giờ nào trong ngày từ 8h30-17h30/  Valid for use at any time during the day from 8:30 AM to 5:30 PM.",
             "- Được chơi 2 lượt/Valid for two rides.",
-            "- Quy định trẻ em đối với trò chơi Máng trượt:/Children under 120cm: Not permitted;120cm–140cm: Free with adult 18+",
-            "- Dưới 120cm: Không được tham gia trò chơi/Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
-            "- Từ 120cm 140cm: Miễn phí tham gia trò chơi cùng người lớn trên 18 tuổi/",
-            "- Thời gian vận hành trò chơi: 8h30 17h30 có thể thay đổi tùy theo tình hình thời tiết./",
+            "- Trẻ dưới 110cm: Không tham gia; 110–140cm: Miễn phí khi đi cùng người lớn 18+/ Children under 110cm: Not permitted; 110–140cm: Free with an adult aged 18+.",
+            "-  Thời gian vận hành trò chơi: 8h30 - 17h30 - có thể thay đổi tùy theo tình hình thời tiết./",
           ];
         }
 
@@ -784,13 +850,10 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
 
         case "35F109D7-E6D8-0E57-50B8-019B58E16FDF": {
           return [
-            "- Vé MÁNG TRƯỢT 1 LƯỢT GIỜ VÀNG: (8H30-9H30) HOẶC (16H30-17H30)/GOLDEN HOUR SINGLE ALPINE COASTER TICKET: (8:30–9:30) or (16:30–17:30)",
-            "- Được sử dụng 1 trong 2 khung giờ sau: (8h30-17h30) hoặc (16h30-17h30)/Can be used during one of the following time slots: (8:30–9:30) or (16:30–17:30)",
-            "- Chỉ được chơi 1 lượt/Valid for one ride only.",
-            "- Quy định trẻ em đối với trò chơi Máng trượt:/Children under 120cm: Not permitted;120cm–140cm: Free with adult 18+",
-            "- Dưới 120cm: Không được tham gia trò chơi/Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
-            "- Từ 120cm 140cm: Miễn phí tham gia trò chơi cùng người lớn trên 18 tuổi/",
-            "- Thời gian vận hành trò chơi: 8h30 17h30 có thể thay đổi tùy theo tình hình thời tiết./",
+            "- Vé MÁNG TRƯỢT 1 LƯỢT GIỜ VÀNG: (8H30-9H30) HOẶC (16H30-17H30)/GOLDEN HOUR SINGLE TICKET: (8:30–9:30 AM) OR (4:30–5:30 PM).",
+            "- Dùng 1 trong 2 khung giờ, 1 lượt/khách/ Valid for 1 ride/guest in either time slot.",
+            "- Trẻ dưới 110cm: Không tham gia; 110–140cm: Miễn phí khi đi cùng người lớn 18+./ Children under 110cm: Not permitted; 110–140cm: Free with an adult aged 18+.",
+            "- Thời gian vận hành: 8h30–17h30, có thể thay đổi tùy điều kiện thời tiết./Operating hours: 8:30 AM–5:30 PM, subject to change depending on weather conditions.",
           ];
         }
 
@@ -799,10 +862,8 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Vé MÁNG TRƯỢT 2 LƯỢT GIỜ VÀNG: (8H30-9H30) HOẶC (16H30-17H30)/GOLDEN HOUR DOUBLE ALPINE COASTER TICKET: (8:30–9:30) or (16:30–17:30)",
             "- Được sử dụng 1 trong 2 khung giờ sau: (8h30-17h30) hoặc (16h30-17h30)/Can be used during one of the following time slots: (8:30–9:30) or (16:30–17:30)",
             "- Được chơi 2 lượt/Valid for two rides.",
-            "- Quy định trẻ em đối với trò chơi Máng trượt:/Children under 120cm: Not permitted;120cm–140cm: Free with adult 18+",
-            "- Dưới 120cm: Không được tham gia trò chơi/Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
-            "- Từ 120cm 140cm: Miễn phí tham gia trò chơi cùng người lớn trên 18 tuổi/",
-            "- Thời gian vận hành trò chơi: 8h30 17h30 có thể thay đổi tùy theo tình hình thời tiết./",
+            "- Trẻ dưới 110cm: Không tham gia; 110–140cm: Miễn phí khi đi cùng người lớn 18+/Children under 110cm: Not permitted; 110–140cm: Free with an adult aged 18+",
+            "- Thời gian vận hành trò chơi: 8h30 - 17h30 - có thể thay đổi tùy theo tình hình thời tiết./Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
           ];
         }
 
@@ -811,22 +872,17 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Vé MÁNG TRƯỢT 3 LƯỢT GIỜ VÀNG: (8H30-9H30) HOẶC (16H30-17H30)/GOLDEN HOUR TRIPLE ALPINE COASTER TICKET: (8:30–9:30) or (16:30–17:30)",
             "- Được sử dụng 1 trong 2 khung giờ sau: (8h30-17h30) hoặc (16h30-17h30)/Can be used during one of the following time slots: (8:30–9:30) or (16:30–17:30)",
             "- Được chơi 3 lượt/Valid for three rides.",
-            "- Quy định trẻ em đối với trò chơi Máng trượt:/Children under 120cm: Not permitted;120cm–140cm: Free with adult 18+",
-            "- Dưới 120cm: Không được tham gia trò chơi/Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
-            "- Từ 120cm 140cm: Miễn phí tham gia trò chơi cùng người lớn trên 18 tuổi/",
-            "- Thời gian vận hành trò chơi: 8h30 17h30 có thể thay đổi tùy theo tình hình thời tiết./",
+            "- Trẻ dưới 110cm: Không tham gia; 110–140cm: Miễn phí khi đi cùng người lớn 18+/Children under 110cm: Not permitted; 110–140cm: Free with an adult aged 18+",
+            "- Thời gian vận hành trò chơi: 8h30 - 17h30 - có thể thay đổi tùy theo tình hình thời tiết./Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
           ];
         }
 
         case "5E38ACCB-7B57-15EE-7651-019B5E4F81DF": {
           return [
-            "- Vé MÁNG TRƯỢT 1 LƯỢT GIỜ VÀNG: (8H30-9H30) HOẶC (16H30-17H30)/GOLDEN HOUR SINGLE ALPINE COASTER TICKET: (8:30–9:30) or (16:30–17:30)",
-            "- Được sử dụng 1 trong 2 khung giờ sau: (8h30-17h30) hoặc (16h30-17h30)/Can be used during one of the following time slots: (8:30–9:30) or (16:30–17:30)",
-            "- Chỉ được chơi 1 lượt/Valid for one ride only.",
-            "- Quy định trẻ em đối với trò chơi Máng trượt:/Children under 120cm: Not permitted;120cm–140cm: Free with adult 18+",
-            "- Dưới 120cm: Không được tham gia trò chơi/Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
-            "- Từ 120cm 140cm: Miễn phí tham gia trò chơi cùng người lớn trên 18 tuổi/",
-            "- Thời gian vận hành trò chơi: 8h30 17h30 có thể thay đổi tùy theo tình hình thời tiết./",
+            "- VÉ MÁNG TRƯỢT 1 LƯỢT GIỜ VÀNG: (8H30-9H30) HOẶC (16H30-17H30)/GOLDEN HOUR SINGLE TICKET: (8:30–9:30 AM) OR (4:30–5:30 PM)",
+            "- Chỉ được chơi 1 lượt/Valid for one ride only/Valid for 1 ride/guest in either time slot.",
+            "- Trẻ dưới 110cm: Không tham gia; 110–140cm: Miễn phí khi đi cùng người lớn 18+/Children under 110cm: Not permitted; 110–140cm: Free with an adult aged 18+.",
+            "- Thời gian vận hành: 8h30–17h30, có thể thay đổi tùy điều kiện thời tiết./Operating hours: 8:30 AM–5:30 PM, subject to change depending on weather conditions.",
           ];
         }
 
@@ -835,10 +891,8 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Vé MÁNG TRƯỢT 2 LƯỢT GIỜ VÀNG: (8H30-9H30) HOẶC (16H30-17H30)/GOLDEN HOUR DOUBLE ALPINE COASTER TICKET: (8:30–9:30) or (16:30–17:30)",
             "- Được sử dụng 1 trong 2 khung giờ sau: (8h30-17h30) hoặc (16h30-17h30)/Can be used during one of the following time slots: (8:30–9:30) or (16:30–17:30)",
             "- Được chơi 2 lượt/Valid for two rides.",
-            "- Quy định trẻ em đối với trò chơi Máng trượt:/Children under 120cm: Not permitted;120cm–140cm: Free with adult 18+",
-            "- Dưới 120cm: Không được tham gia trò chơi/Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
-            "- Từ 120cm 140cm: Miễn phí tham gia trò chơi cùng người lớn trên 18 tuổi/",
-            "- Thời gian vận hành trò chơi: 8h30 17h30 có thể thay đổi tùy theo tình hình thời tiết./",
+            "- Trẻ dưới 110cm: Không tham gia; 110–140cm: Miễn phí khi đi cùng người lớn 18+/Children under 110cm: Not permitted; 110–140cm: Free with an adult aged 18+",
+            "- Thời gian vận hành trò chơi: 8h30 - 17h30 - có thể thay đổi tùy theo tình hình thời tiết./Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
           ];
         }
 
@@ -847,10 +901,8 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Vé MÁNG TRƯỢT 3 LƯỢT GIỜ VÀNG: (8H30-9H30) HOẶC (16H30-17H30)/GOLDEN HOUR TRIPLE ALPINE COASTER TICKET: (8:30–9:30) or (16:30–17:30)",
             "- Được sử dụng 1 trong 2 khung giờ sau: (8h30-17h30) hoặc (16h30-17h30)/Can be used during one of the following time slots: (8:30–9:30) or (16:30–17:30)",
             "- Được chơi 3 lượt/Valid for three rides.",
-            "- Quy định trẻ em đối với trò chơi Máng trượt:/Children under 120cm: Not permitted;120cm–140cm: Free with adult 18+",
-            "- Dưới 120cm: Không được tham gia trò chơi/Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
-            "- Từ 120cm 140cm: Miễn phí tham gia trò chơi cùng người lớn trên 18 tuổi/",
-            "- Thời gian vận hành trò chơi: 8h30 17h30 có thể thay đổi tùy theo tình hình thời tiết./",
+            "- Trẻ dưới 110cm: Không tham gia; 110–140cm: Miễn phí khi đi cùng người lớn 18+/Children under 110cm: Not permitted; 110–140cm: Free with an adult aged 18+",
+            "- Thời gian vận hành trò chơi: 8h30 - 17h30 - có thể thay đổi tùy theo tình hình thời tiết./Game operation hours: 8:30 AM – 5:30 PM (subject to change depending on weather conditions)",
           ];
         }
         case "E87820F2-4812-9D93-733E-019795EF0379": {
@@ -975,11 +1027,12 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
 
         case "8F9DF92C-8924-14B6-1A56-019D09F457B2": {
           return [
-            "- Đối tượng: TRẺ EM THƯỜNG TRÚ ĐÀ NẴNG từ 1m00-1m40. Xuất trình hộ khẩu/giấy khai sinh/giấy tờ tùy thân có ảnh,bản gốc để qua cổng kiểm soát vé./Eligible:CHILDREN PERMANENTLY RESIDING IN DA NANG 1m00-1m40,present household registration/birth certificate/original photo ID at the ticket control gate",
-            "- Bao gồm:/Includes:",
-            "  +CÁP TREO: Được sử dụng không giới hạn trong vòng 03 ngày liên tiếp trong khoảng thời gian hiệu lực in trên vé/+Cable car:Unlimited use for 03 consecutive days within the validity period printed on the ticket",
-            "  + Nhà hàng áp dụng: Brasserie,Sushi Bar,Bulgogi,1901,Beer Plaza,Kavkaz (09:00 – 16:00)/+Applicable restaurants:Brasserie,Sushi Bar,Bulgogi,1901,Beer Plaza,Kavkaz (09:00 – 16:00)",
-            "-  Voucher ẩm thực không hoàn/hủy trong mọi trường hợp;có giá trị sử dụng 01 lần trong 01 ngày,tại 01 nhà hàng trong danh sách; không hoàn lại tiền thừa/The F&B voucher is non-refundable and non-cancellable; valid for one-time use within one day, at one restaurant in the list only;no change will be given",
+            "- VÉ BẢO TÀNG ÁNH SÁNG/LIGHT MUSEUM TICKET",
+            "- Dành cho khách cao từ 140cm trở lên/For GUESTS taller than 1m40.",
+            "- Trẻ em dưới 140cm được miễn phí tham quan/Children under 140cm are free of charge. ",
+            "- Thời gian hoạt động: 09h00 - 17h00/Operating hours: 09:00 am - 05:00 pm",
+            "- Địa điểm: Lối vào ga Louvre (khu vực đỉnh núi)/Location: Louvre Station entrance (mountain peak area)",
+            "-  LƯU Ý: Không đặt máy ảnh trực tiếp vào tia laser. Vui lòng không sử dụng đèn flash trong suốt quá trình trải nghiệm/ Notice: Do not expose camera sensors directly to laser beams. Please do not use flash photography during the experience",
           ];
         }
 
@@ -1261,6 +1314,226 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
     }
     case "HTI": {
       switch (productCode) {
+        case "12C62986-C7F4-29EA-4EC1-01A2C2E8CC73":
+          return [
+            "- Combo bao gồm vé cáp treo 1 chiều và buffet trưa tại nhà hàng Mango dành cho khách cao trên 1m40/Combo includes a one-way cable car ticket and lunch buffet at Mango Restaurant for guests over 1.40m tall",
+            "- Thời gian buffet: 11:00 - 12:30 hoặc 13:00 - 14:30/Buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+            "- Miễn phí tham quan Cầu Hôn trong khung giờ 07:00 - 17:30 hoặc 20:15 - 23:00/Free access to Kiss Bridge from 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+            " Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "A3FA7FB8-1C6F-DA20-501A-01A2C2F7E154":
+          return [
+            "- Combo bao gồm vé cáp treo 1 chiều và buffet trưa tại nhà hàng Mango dành cho trẻ em cao từ 1m đến 1m40/Combo includes a one-way cable car ticket and lunch buffet at Mango Restaurant for children from 1m to 1.40m tall",
+            "- Tặng 1 coupon đồ uống: 1 ly Sun KraftBeer hoặc 1 ly nước ép dưa hấu/Complimentary drink coupon: 1 Sun KraftBeer or 1 glass of watermelon juice",
+            "- Thời gian buffet: 11:00 - 12:30 hoặc 13:00 - 14:30/Buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+            "- Miễn phí tham quan Cầu Hôn trong khung giờ 07:00 - 17:30 hoặc 20:15 - 23:00/Free access to Kiss Bridge from 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+        case "BA7702D3-57F4-015A-1291-01A2C2FCE357":
+          return [
+            "- Combo bao gồm vé cáp treo khứ hồi và buffet trưa tại nhà hàng Mango dành cho khách cao trên 1m40/Combo includes a round-trip cable car ticket and lunch buffet at Mango Restaurant for guests over 1.40m tall",
+            "- Thời gian buffet: 11:00 - 12:30 hoặc 13:00 - 14:30/Buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+            "- Miễn phí tham quan Cầu Hôn trong khung giờ 07:00 - 17:30 hoặc 20:15 - 23:00/Free access to Kiss Bridge from 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "CDB596D2-81FB-9BFB-32BD-01A2C2FF8CDC":
+          return [
+            "- Combo bao gồm vé cáp treo khứ hồi và buffet trưa tại nhà hàng Mango dành cho trẻ em cao từ 1m đến 1m40/Combo includes a round-trip cable car ticket and lunch buffet at Mango Restaurant for children from 1m to 1.40m tall",
+            "- Thời gian buffet: 11:00 - 12:30 hoặc 13:00 - 14:30/Buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+            "- Miễn phí tham quan Cầu Hôn trong khung giờ 07:00 - 17:30 hoặc 20:15 - 23:00/Free access to Kiss Bridge from 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "0F6CEAAB-ED22-351C-6729-0197687B5153":
+          return [
+            "- Show Kiss of the Sea diễn ra lúc 21:00 hằng ngày/Kiss of the Sea show takes place at 9:00 PM daily",
+            "- Miễn phí tham quan Cầu Hôn trong khung giờ 07:00 - 17:30 hoặc 20:15 - 23:00/Free access to Kiss Bridge from 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "69EF9519-E907-19EE-66BF-0197687B4EF4":
+          return [
+            "- Đơn hàng phải mua tối thiểu 2 vé và số lượng vé phải là số chẵn/Minimum purchase is 2 tickets per order, and the ticket quantity must be an even number",
+            "- Show Kiss of the Sea diễn ra lúc 21:00 hằng ngày/Kiss of the Sea show takes place at 9:00 PM daily",
+            "- Miễn phí tham quan Cầu Hôn trong khung giờ 07:00 - 17:30 hoặc 20:15 - 23:00/Free access to Kiss Bridge from 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "BC55F1BE-62EC-2FC8-5D89-0197687B128F":
+          return [
+            "- Vé dành cho người lớn cao trên 1m40/Ticket is for adults over 1.40m tall",
+            "- Miễn phí tham quan Cầu Hôn trong khung giờ 07:00 - 17:30 hoặc 20:15 - 23:00/Free access to Kiss Bridge from 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "5C9A023C-816B-9C08-600C-0197687B2286":
+          return [
+            "- Vé dành cho trẻ em cao từ 1m đến 1m40/Ticket is for children from 1m to 1.40m tall",
+            "- Miễn phí tham quan Cầu Hôn trong khung giờ 07:00 - 17:30 hoặc 20:15 - 23:00/Free access to Kiss Bridge from 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "3A9EA374-6519-FC60-5B74-0197687B06A4":
+          return [
+            "- Vé buffet trưa Mango dành cho người lớn cao trên 1m40/Mango lunch buffet ticket for adults over 1.40m tall",
+            "- Thời gian buffet: 11:00 - 12:30 hoặc 13:00 - 14:30/Buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+          ];
+
+        case "4AC51A70-6480-96DB-5DF5-0197687B14DF":
+          return [
+            "- Vé buffet trưa Mango dành cho trẻ em cao từ 1m đến 1m40/Mango lunch buffet ticket for children from 1m to 1.40m tall",
+            "- Thời gian buffet: 11:00 - 12:30 hoặc 13:00 - 14:30/Buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+          ];
+
+        case "C11D182D-917A-549B-6792-0197687B542F":
+          return [
+            "- Vé tham quan Cầu Hôn/Kiss Bridge admission ticket",
+            "- Thời gian tham quan: 07:00 - 17:30 hoặc 20:15 - 23:00/Visiting hours: 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+          ];
+
+        case "8BA1618A-2B19-F165-6928-0197687B5DCB":
+          return [
+            "- Vé dành cho khách cao trên 1m/Ticket is for guests over 1m tall",
+            "- Được sử dụng dịch vụ ưu tiên và khu vực chỗ ngồi riêng tại nhà hàng/Includes priority services and a private seating area at the restaurant",
+            "- Giờ cao điểm: thời gian vào cổng ưu tiên từ 10:00 - 11:00 và thời gian ra cổng từ 15:30 - 17:00/Peak hours: priority admission from 10:00 AM - 11:00 AM and exit from 3:30 PM - 5:00 PM",
+            "- Vui lòng mang Wow Pass đến quầy vé để đổi vòng tay ưu tiên/Please bring your Wow Pass to the ticket counter to exchange it for a priority wristband",
+          ];
+
+        case "62C3B27D-92A5-BC2F-6865-01A2C30DB4C2":
+          return [
+            "- Vé dành cho khách cao trên 1m/Ticket is for guests over 1m tall",
+            "- Ưu tiên sử dụng cáp treo/Priority access to the cable car",
+            "- Được sử dụng khu vực chỗ ngồi riêng tại nhà hàng/Includes a private seating area at the restaurant",
+            "- Không giới hạn lượt chơi các trò chơi tại Exotica/Unlimited access to rides at Exotica",
+            "- Được sử dụng các dịch vụ tiện ích tại công viên nước/Includes access to water park utility services",
+            "- Tặng đồ uống chào mừng/Complimentary welcome drink",
+            "- Giờ cao điểm: thời gian vào cổng ưu tiên từ 10:00 - 11:00 và thời gian ra cổng từ 15:30 - 17:00/Peak hours: priority admission from 10:00 AM - 11:00 AM and exit from 3:30 PM - 5:00 PM",
+            "- Vui lòng mang Wow Pass đến quầy vé để đổi vòng tay ưu tiên/Please bring your Wow Pass to the ticket counter to exchange it for a priority wristband",
+          ];
+
+        case "29ACFBCB-005E-21E1-40C7-01A176EE30AA":
+          return [
+            "- Vé dành cho người lớn cao trên 1m40/Ticket is for adults over 1.40m tall",
+            "- Tặng voucher ẩm thực trị giá 100.000 VNĐ/Complimentary F&B voucher worth VND 100,000",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "E4FCBB11-56A3-60D0-7E9F-01A176F51F88":
+          return [
+            "- Vé dành cho trẻ em cao từ 1m đến 1m40/Ticket is for children from 1m to 1.40m tall",
+            "- Tặng voucher ẩm thực trị giá 100.000 VNĐ/Complimentary F&B voucher worth VND 100,000",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "B58BE416-5BC4-529B-3F3E-01A2C4B07DE8":
+          return [
+            "- Đồng giá NGƯỜI LỚN và TRẺ EM (dưới 1m miễn phí)/Same price for ADULT and CHILD (under 1m free)",
+            "- Show Symphony of the Sea mùa 3 diễn ra từ 19:30 - 20:10 tại khán đài Sunset Beach/Symphony of the Sea Season 3 takes place from 7:30 PM to 8:10 PM at Sunset Beach Grandstand",
+            "- Show Kiss of the Sea diễn ra lúc 21:00 hằng ngày/Kiss of the Sea show takes place at 9:00 PM daily",
+            "- Miễn phí tham quan Cầu Hôn trong khung giờ 07:00 - 17:30 hoặc 20:15 - 23:00/Free access to Kiss Bridge from 7:00 AM - 5:30 PM or 8:15 PM - 11:00 PM",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "D809B1A2-44B7-A04F-102B-01A2C4B7483F":
+          return [
+            "- Đồng giá NGƯỜI LỚN và TRẺ EM (dưới 1m miễn phí)/Same price for ADULT and CHILD (under 1m free)",
+            "- Show Kiss of the Sea diễn ra lúc 21:00 hằng ngày/Kiss of the Sea show takes place at 9:00 PM daily",
+            "- Show Symphony of the Sea diễn ra từ 19:30 - 20:10/Symphony of the Sea show takes place from 7:30 PM to 8:10 PM",
+            "- Buffet tối từ 17:30 - 20:30 tại nhà hàng Sun Bavaria/Dinner buffet from 5:30 PM to 8:30 PM at Sun Bavaria Restaurant",
+            "- Nhà hàng mở cửa từ 16:30 - 23:00/Restaurant opening hours: 4:30 PM - 11:00 PM",
+            "- Miễn phí không giới hạn bia Sun Kraft và nước ép đóng hộp trong thời gian dùng buffet/Unlimited Sun Kraft beer and packaged juice are included during the buffet",
+            "- Miễn phí 1 lượt tham quan Cầu Hôn/One complimentary visit to Kiss Bridge",
+            "- Chỗ ngồi tại nhà hàng do nhà hàng sắp xếp/Restaurant seating is arranged by the restaurant",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "9E7C6DE5-F982-7008-3F59-01A2C53DD207":
+          return [
+            "- Đồng giá NGƯỜI LỚN và TRẺ EM (dưới 1m miễn phí)/Same price for ADULT and CHILD (under 1m free)",
+            "- Show Kiss of the Sea diễn ra lúc 21:00 hằng ngày/Kiss of the Sea show takes place at 9:00 PM daily",
+            "- Show Symphony of the Sea diễn ra từ 19:30 - 20:10/Symphony of the Sea show takes place from 7:30 PM to 8:10 PM",
+            "- Buffet tối từ 17:30 - 20:30 tại nhà hàng Sun Bavaria/Dinner buffet from 5:30 PM to 8:30 PM at Sun Bavaria Restaurant",
+            "- Nhà hàng mở cửa từ 16:30 - 23:00/Restaurant opening hours: 4:30 PM - 11:00 PM",
+            "- Miễn phí không giới hạn bia Sun Kraft và nước ép đóng hộp trong thời gian dùng buffet/Unlimited Sun Kraft beer and packaged juice are included during the buffet",
+            "- Miễn phí 1 lượt tham quan Cầu Hôn/One complimentary visit to Kiss Bridge",
+            "- Chỗ ngồi tại nhà hàng do nhà hàng sắp xếp/Restaurant seating is arranged by the restaurant",
+            "- Vé chỉ có giá trị sử dụng trong ngày/Ticket is valid for use on the day of redemption",
+          ];
+
+        case "3B5BD501-F92A-30D1-1354-01A2C5409C6A":
+          return [
+            "- Vé dành cho người lớn cao trên 1m40/Ticket is for adults over 1.40m tall",
+            "- Bao gồm vé cáp treo khứ hồi/Includes a round-trip cable car ticket",
+            "- Bao gồm buffet trưa tại nhà hàng Mango/Lunch buffet at Mango Restaurant is included",
+            "- Thời gian buffet trưa: 11:00 - 12:30 hoặc 13:00 - 14:30/Lunch buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+            "- Show Symphony of the Sea diễn ra từ 19:30 - 20:10/Symphony of the Sea show takes place from 7:30 PM to 8:10 PM",
+            "- Show Kiss of the Sea diễn ra lúc 21:00 hằng ngày/Kiss of the Sea show takes place at 9:00 PM daily",
+            "- Buffet tối từ 17:30 - 20:30 tại nhà hàng Sun Bavaria/Dinner buffet from 5:30 PM to 8:30 PM at Sun Bavaria Restaurant",
+            "- Nhà hàng Sun Bavaria mở cửa từ 16:30 - 23:00/Sun Bavaria Restaurant opening hours: 4:30 PM - 11:00 PM",
+            "- Tặng voucher ẩm thực trị giá 100.000 VNĐ/Complimentary F&B voucher worth VND 100,000",
+            "- Miễn phí tham quan Cầu Hôn/Complimentary access to Kiss Bridge",
+            "- Miễn phí không giới hạn bia Sun Kraft và nước ép đóng hộp trong thời gian dùng buffet/Unlimited Sun Kraft beer and packaged juice are included during the buffet",
+            "- Vé có giá trị trong 2 ngày kể từ ngày quét vé lần đầu, trong thời hạn sử dụng in trên vé/Ticket is valid for 2 days from the first scan, within the validity period printed on the ticket",
+            "- Bàn view Premium tại nhà hàng Sun Bavaria chỉ áp dụng trong ngày đầu tiên, phụ thu không được hoàn lại nếu không sử dụng/Premium-view table at Sun Bavaria Restaurant is available on the first day only; the surcharge is non-refundable if unused",
+            "- Chỗ ngồi tại nhà hàng do nhà hàng sắp xếp/Restaurant seating is arranged by the restaurant",
+          ];
+
+        case "B1B3114A-68AF-2CA3-42AF-01A2C5447FBF":
+          return [
+            "- Vé dành cho người lớn cao trên 1m40/Ticket is for adults over 1.40m tall",
+            "- Bao gồm vé cáp treo khứ hồi/Includes a round-trip cable car ticket",
+            "- Bao gồm buffet trưa tại nhà hàng Mango/Lunch buffet at Mango Restaurant is included",
+            "- Thời gian buffet trưa: 11:00 - 12:30 hoặc 13:00 - 14:30/Lunch buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+            "- Show Symphony of the Sea diễn ra từ 19:30 - 20:10/Symphony of the Sea show takes place from 7:30 PM to 8:10 PM",
+            "- Show Kiss of the Sea diễn ra lúc 21:00 hằng ngày/Kiss of the Sea show takes place at 9:00 PM daily",
+            "- Buffet tối từ 17:30 - 20:30 tại nhà hàng Sun Bavaria/Dinner buffet from 5:30 PM to 8:30 PM at Sun Bavaria Restaurant",
+            "- Nhà hàng Sun Bavaria mở cửa từ 16:30 - 23:00/Sun Bavaria Restaurant opening hours: 4:30 PM - 11:00 PM",
+            "- Tặng voucher ẩm thực trị giá 100.000 VNĐ/Complimentary F&B voucher worth VND 100,000",
+            "- Miễn phí tham quan Cầu Hôn/Complimentary access to Kiss Bridge",
+            "- Miễn phí không giới hạn bia Sun Kraft và nước ép đóng hộp trong thời gian dùng buffet/Unlimited Sun Kraft beer and packaged juice are included during the buffet",
+            "- Vé có giá trị trong 2 ngày kể từ ngày quét vé lần đầu, trong thời hạn sử dụng in trên vé/Ticket is valid for 2 days from the first scan, within the validity period printed on the ticket",
+            "- Bàn view Premium tại nhà hàng Sun Bavaria chỉ áp dụng trong ngày đầu tiên, phụ thu không được hoàn lại nếu không sử dụng/Premium-view table at Sun Bavaria Restaurant is available on the first day only; the surcharge is non-refundable if unused",
+            "- Chỗ ngồi tại nhà hàng do nhà hàng sắp xếp/Restaurant seating is arranged by the restaurant",
+          ];
+
+        case "88AF89CB-6001-9287-5E81-01A2C5429C98":
+          return [
+            "- Vé dành cho trẻ em cao từ 1m đến 1m40/Ticket is for children from 1m to 1.40m tall",
+            "- Bao gồm vé cáp treo khứ hồi/Includes a round-trip cable car ticket",
+            "- Bao gồm buffet trưa tại nhà hàng Mango/Lunch buffet at Mango Restaurant is included",
+            "- Thời gian buffet trưa: 11:00 - 12:30 hoặc 13:00 - 14:30/Lunch buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+            "- Show Symphony of the Sea diễn ra từ 19:30 - 20:10/Symphony of the Sea show takes place from 7:30 PM to 8:10 PM",
+            "- Show Kiss of the Sea diễn ra lúc 21:00 hằng ngày/Kiss of the Sea show takes place at 9:00 PM daily",
+            "- Buffet tối từ 17:30 - 20:30 tại nhà hàng Sun Bavaria/Dinner buffet from 5:30 PM to 8:30 PM at Sun Bavaria Restaurant",
+            "- Nhà hàng Sun Bavaria mở cửa từ 16:30 - 23:00/Sun Bavaria Restaurant opening hours: 4:30 PM - 11:00 PM",
+            "- Tặng voucher ẩm thực trị giá 100.000 VNĐ/Complimentary F&B voucher worth VND 100,000",
+            "- Miễn phí tham quan Cầu Hôn/Complimentary access to Kiss Bridge",
+            "- Miễn phí không giới hạn bia Sun Kraft và nước ép đóng hộp trong thời gian dùng buffet/Unlimited Sun Kraft beer and packaged juice are included during the buffet",
+            "- Vé có giá trị trong 2 ngày kể từ ngày quét vé lần đầu, trong thời hạn sử dụng in trên vé/Ticket is valid for 2 days from the first scan, within the validity period printed on the ticket",
+            "Bàn view Premium tại nhà hàng Sun Bavaria chỉ áp dụng trong ngày đầu tiên, phụ thu không được hoàn lại nếu không sử dụng/Premium-view table at Sun Bavaria Restaurant is available on the first day only; the surcharge is non-refundable if unused",
+            "- Chỗ ngồi tại nhà hàng do nhà hàng sắp xếp/Restaurant seating is arranged by the restaurant",
+          ];
+
+        case "D12A0B67-E5AB-666B-0F49-01A2C546837B":
+          return [
+            "- Vé dành cho trẻ em cao từ 1m đến 1m40/Ticket is for children from 1m to 1.40m tall",
+            "- Bao gồm vé cáp treo khứ hồi/Includes a round-trip cable car ticket",
+            "- Bao gồm buffet trưa tại nhà hàng Mango/Lunch buffet at Mango Restaurant is included",
+            "- Thời gian buffet trưa: 11:00 - 12:30 hoặc 13:00 - 14:30/Lunch buffet time: 11:00 AM - 12:30 PM or 1:00 PM - 2:30 PM",
+            "- Show Symphony of the Sea diễn ra từ 19:30 - 20:10/Symphony of the Sea show takes place from 7:30 PM to 8:10 PM",
+            "- Show Kiss of the Sea diễn ra lúc 21:00 hằng ngày/Kiss of the Sea show takes place at 9:00 PM daily",
+            "- Buffet tối từ 17:30 - 20:30 tại nhà hàng Sun Bavaria/Dinner buffet from 5:30 PM to 8:30 PM at Sun Bavaria Restaurant",
+            "- Nhà hàng Sun Bavaria mở cửa từ 16:30 - 23:00/Sun Bavaria Restaurant opening hours: 4:30 PM - 11:00 PM",
+            "- Tặng voucher ẩm thực trị giá 100.000 VNĐ/Complimentary F&B voucher worth VND 100,000",
+            "- Miễn phí tham quan Cầu Hôn/Complimentary access to Kiss Bridge",
+            "- Miễn phí không giới hạn bia Sun Kraft và nước ép đóng hộp trong thời gian dùng buffet/Unlimited Sun Kraft beer and packaged juice are included during the buffet",
+            "- Vé có giá trị trong 2 ngày kể từ ngày quét vé lần đầu, trong thời hạn sử dụng in trên vé/Ticket is valid for 2 days from the first scan, within the validity period printed on the ticket",
+            "- Bàn view Premium tại nhà hàng Sun Bavaria chỉ áp dụng trong ngày đầu tiên, phụ thu không được hoàn lại nếu không sử dụng/Premium-view table at Sun Bavaria Restaurant is available on the first day only; the surcharge is non-refundable if unused",
+            "- Chỗ ngồi tại nhà hàng do nhà hàng sắp xếp/Restaurant seating is arranged by the restaurant",
+          ];
+
         case "0F6CEAAB-ED22-351C-6729-0197687B5153": {
           return [
             "- Show DIỄN HÀNG NGÀY/SHOW DAILY",
@@ -1512,6 +1785,75 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             " + Welcome drink/+ Welcome drink.",
             "- Thời gian cao điểm KDL: Giờ đi 10:00-11:00, giờ về 15:30-17:00./Peak time at the area: Admission time from 10:00a.m 11:00a.m and out of gate from 3:30p.m 5:00p.m.",
             "- MANG VÉ WOW PASS TỚI QUẦY VÉ ĐỂ ĐỔI VÒNG TAY ƯU TIÊN TRƯỚC KHI SỬ DỤNG./BRING YOUR WOW PASS TO THE TICKET COUNTER TO EXCHANGE YOUR PRIORITY BRACELET BEFORE USEING.",
+          ];
+        }
+        case "C6A013B0-7D5D-6408-40ED-01A26EDCBD2B": {
+          return [
+            "- Đồng giá NGƯỜI LỚN và TRẺ EM (dưới 1m miễn phí)/Same price for ADULT and CHILD (under 1m free)",
+            "- Vé bao gồm:/Ticket includes:",
+            "  + SHOW BẢN GIAO HƯỞNG CỦA BIỂN (MÙA 3): 19:30-20:10/SYMPHONY OF THE SEA SHOW (SEASON 3): 7:30p.m-8:10p.m",
+            "  + BUFFET TỐI: 17:00 - 21:00 Tại nhà hàng SUN BAVARIA/DINNER BUFFET: 5:00p.m-09:00p.m at Restaurant: SUN BAVARIA",
+            "- Giờ mở cửa nhà hàng: 16:30-23:00/Restaurant operating hours: 4:30 PM - 11:00 PM.",
+            "- Sử dụng không giới hạn bia thủ công Sun Kraft beer&nước ép đóng hộp trong khung giờ Buffet/Unlimited servings of Sun Kraft craft beer and packaged fruit juice are included during buffet hours.",
+            "- Miễn phí tham quan CẦU HÔN từ 7h00-17h30 hoặc 20h15-23h00/KISS BRIDGE:7:00 am - 5:30 pm or 8:15 pm - 11:00 pm",
+            "- Chỗ ngồi bố trí bởi nhà hàng,vui lòng tuân thủ/Restaurant-arranged seating,please comply",
+            "- Các dịch vụ sử dụng chung 1 ngày/Services used within one day",
+            "- Thời gian hoạt động có thể thay đổi, vui lòng cập nhật thông tin trên website: https://sunworld.vn/operations trước khi khởi hành/Operating hours are subject to change. Please check the latest information on the website: https://sunworld.vn/en/operations before departure",
+          ];
+        }
+        case "33464D4A-84BF-A3C7-208B-01A26EE3DC3B": {
+          return [
+            "- Đồng giá NGƯỜI LỚN và TRẺ EM (dưới 1m miễn phí)/Same price for ADULT and CHILD (under 1m free)",
+            "- Vé bao gồm:/Ticket includes:",
+            "  + COUNTDOWN BUFFET: 22:00 - 00:30",
+            "  + PHÁO HOA&CHƯƠNG TRÌNH NGHỆ THUẬT COUNTDOWN NEW YEAR 2027/FIREWORKS&NEW YEAR 2027 COUNTDOWN PERFORMANCES",
+            "- Thời gian hoạt động có thể thay đổi, vui lòng cập nhật thông tin trên website: https://sunworld.vn/operations trước khi khởi hành/Operating hours are subject to change. Please check the latest information on the website: https://sunworld.vn/en/operations before departure",
+          ];
+        }
+        case "0A3B497C-8D3B-7E4F-3F1D-019B253D8EBD": {
+          return [
+            "- Đồng giá NGƯỜI LỚN và TRẺ EM (dưới 1m miễn phí)/Same price for ADULT and CHILD (under 1m free)",
+            "- Vé bao gồm:/Ticket includes:",
+            "  + SHOW BẢN GIAO HƯỞNG CỦA BIỂN (MÙA 3): 19:30-20:10/SYMPHONY OF THE SEA SHOW (SEASON 3): 7:30p.m-8:10p.m",
+            "  + BUFFET TỐI: 17:00 - 21:00 (Sử dụng không giới hạn bia thủ công Sun Kraft beer&nước ép đóng hộp trong khung giờ Buffet)/DINNER BUFFET: 17:00–21:00 (Unlimited Sun Kraft craft beer & packaged fruit juice during buffet hours)",
+            "  + COUNTDOWN BUFFET: 22:00 - 00:30",
+            "  + PHÁO HOA&CHƯƠNG TRÌNH NGHỆ THUẬT COUNTDOWN NEW YEAR 2027/FIREWORKS&NEW YEAR 2027 COUNTDOWN PERFORMANCES",
+            "  + THAM QUAN CẦU HÔN từ 7:00-17:30 hoặc 20:15-23:00/KISS BRIDGE VISIT: 07:00–17:30 or 20:15–23:00",
+            "- Nhà hàng: SUN BAVARIA./Restaurant: SUN BAVARIA.",
+            "- Chỗ ngồi bố trí bởi nhà hàng,vui lòng tuân thủ/Restaurant-arranged seating,please comply",
+            "- Các dịch vụ sử dụng chung 1 ngày/Services used within one day",
+            "- Thời gian hoạt động có thể thay đổi, vui lòng cập nhật thông tin trên website: https://sunworld.vn/operations trước khi khởi hành/Operating hours are subject to change. Please check the latest information on the website: https://sunworld.vn/en/operations before departure",
+          ];
+        }
+        case "B2E42F02-7156-D040-2E00-01A26EE8C54C": {
+          return [
+            "- Đồng giá NGƯỜI LỚN và TRẺ EM (dưới 1m miễn phí)/Same price for ADULT and CHILD (under 1m free)",
+            "- Vé bao gồm:/Ticket includes:",
+            "  + XEM PHÁO HOA/FIREWORKS VIEWING",
+            "  + ĐỒ ĂN & ĐỒ UỐNG",
+            "- Thời gian: Từ 23:00 đêm 31/12/2026/Time: From 23:00 on December 31, 2026",
+            "- Khu vực xem: Tại khán đài KOTS/ Viewing area: At the Kiss of the Sea (KOTS) grandstands.",
+            "- Thời gian hoạt động có thể thay đổi, vui lòng cập nhật thông tin trên website: https://sunworld.vn/operations trước khi khởi hành/Operating hours are subject to change. Please check the latest information on the website: https://sunworld.vn/en/operations before departure",
+          ];
+        }
+        case "31733115-FDC1-F438-1F8D-01A26EEF5773": {
+          return [
+            "- Đồng giá NGƯỜI LỚN và TRẺ EM (dưới 1m miễn phí)/Same price for ADULT and CHILD (under 1m free)",
+            "- Vé bao gồm:/Ticket includes:",
+            "  + XEM PHÁO HOA/FIREWORKS VIEWING",
+            "  + SNACKS",
+            "- Thời gian: Từ 23:00 đêm 31/12/2026/Time: From 23:00 on December 31, 2026",
+            "- Khu vực xem: Tại khán đài SOTS/ Viewing area: At the Kiss of the Sea (SOTS ) grandstands.",
+            "- Thời gian hoạt động có thể thay đổi, vui lòng cập nhật thông tin trên website: https://sunworld.vn/operations trước khi khởi hành/Operating hours are subject to change. Please check the latest information on the website: https://sunworld.vn/en/operations before departure",
+          ];
+        }
+        case "2CD0D0AE-2FFC-8D38-3AF8-01A2733C3E70": {
+          return [
+            "- COUNTDOWN CHILL SHOW",
+            "- Địa điểm: Tại Sunset Beach từ 23:00 - Khuya/Location: Sunset Beach, from 11:00 PM until late at night",
+            "  + 1 snack (đồ ăn nhẹ)1 snack/1 snack",
+            "  + 2 lon Sun KraftBeer/2 cans of Sun KraftBeer",
+            "  + Mega Fireworks & Drone Show/Mega Fireworks & Drone Show",
           ];
         }
       }
@@ -1829,94 +2171,121 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Giờ mở cửa: mở trước và đóng sau giờ vận hành cáp treo 1 tiếng/ Opening hours: opens 1 hour before and closes 1 hour after the cable car operating hours",
           ];
         }
-        case "67546F24-A3A3-BF9B-011B-0193054BC503": {
-          return [
-            "- Vé cáp treo khứ hồi tham quan đỉnh Vân Sơn  Áp dụng cho KHÁCH từ 1m40 trở lên/Round-trip Cable Car ticket to Van Son Peak for VISITORS over 1m40 tall",
-          ];
-        }
-
+        case "67546F24-A3A3-BF9B-011B-0193054BC503":
         case "9033F6F5-3CD4-FDA2-3992-019401D5547F": {
           return [
-            "- Vé cáp treo khứ hồi tham quan đỉnh Vân Sơn Áp dụng cho KHÁCH từ 1m40 trở lên/Round-trip Cable Car ticket to Van Son Peak for VISITORS over 1m40 tall",
-            "Qua cổng soát vé cáp treo: Sau 17h00/+ Check in: After 5:00 pm",
+            "- Vé cáp treo khứ hồi tham quan đỉnh Vân Sơn/Round-trip Cable Car ticket to Van Son Peak",
+            "- Áp dụng cho KHÁCH từ 1m40 trở lên/VISITORS over 1m40 tall",
+            "- GIÁ VÉ THAY ĐỔI THEO GIỜ SỬ DỤNG DỊCH VỤ CÁP TREO:/Ticket Prices change according to Cable Car boarding time:",
+            " + Qua cổng soát vé cáp treo: Cả ngày/Check in: All day",
+            " + Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
           ];
         }
 
-        case "2B509EBA-B37E-9539-1827-0193055B2B6F": {
-          return [
-            "- Vé cáp treo khứ hồi tham quan đỉnh Vân Sơn Áp dụng cho KHÁCH từ 1m-1m4/Round-trip Cable Car ticket to Van Son Peak for VISITORS 1m 1m40 tall",
-          ];
-        }
-
+        case "2B509EBA-B37E-9539-1827-0193055B2B6F":
         case "3E4763E8-973B-5D6A-77EB-019401D6E0E3": {
           return [
-            "- Vé cáp treo khứ hồi tham quan đỉnh Vân Sơn Áp dụng cho KHÁCH từ 1m-1m4/Round-trip Cable Car ticket to Van Son Peak for VISITORS 1m 1m40 tall",
-            "Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Vé cáp treo khứ hồi tham quan đỉnh Vân Sơn/Round-trip Cable Car ticket to Van Son Peak",
+            "- Áp dụng cho TRẺ EM 1m00-1m40/VISITORS 1m00 - 1m40 tall",
+            "- GIÁ VÉ THAY ĐỔI THEO GIỜ SỬ DỤNG DỊCH VỤ CÁP TREO:/Ticket Prices change according to Cable Car boarding time:",
+            " + Qua cổng soát vé cáp treo: Cả ngày/Check in: All day",
+            " + Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
           ];
         }
 
-        case "A09FCB3F-5885-2B8B-11BF-01930556CD05": {
-          return [
-            "- Vé cáp treo khứ hồi đi từ Chùa Hang lên đỉnh Vân Sơn Áp dụng cho KHÁCH từ 1m40 trở lên/Round-trip Cable Car ticket from Hang Pagoda to Van Son Peak for VISITORS over 1m40 tall",
-          ];
-        }
-
+        case "A09FCB3F-5885-2B8B-11BF-01930556CD05":
         case "8795C895-920A-779F-29FA-019401D89CFB": {
           return [
-            "- Vé cáp treo khứ hồi đi từ Chùa Hang lên đỉnh Vân Sơn Áp dụng cho KHÁCH từ 1m40 trở lên/Round-trip Cable Car ticket from Hang Pagoda to Van Son Peak for VISITORS over 1m40 tall",
-            "Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Vé cáp treo khứ hồi đi từ Chùa Hang lên đỉnh Vân Sơn/ Round-trip Cable Car ticket from Hang Pagoda to Van Son Peak ",
+            "- Áp dụng cho KHÁCH trên 1m40/ VISITORS over 1m40 tall",
+            "- GIÁ VÉ THAY ĐỔI THEO GIỜ SỬ DỤNG DỊCH VỤ CÁP TREO:/Ticket Prices change according to Cable Car boarding time:",
+            " + Qua cổng soát vé cáp treo: Cả ngày/Check in: All day",
+            " + Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
           ];
         }
 
-        case "A8832E32-881F-ED93-1659-0193055A0E86": {
-          return [
-            "- Vé cáp treo khứ hồi đi từ Chùa Hang lên đỉnh Vân Sơn Áp dụng cho KHÁCH từ 1m 1m40/Round-trip Cable Car ticket from Hang Pagoda to Van Son Peak for VISITORS 1m 1m40 tall",
-          ];
-        }
-
+        case "A8832E32-881F-ED93-1659-0193055A0E86":
         case "3E39C779-F590-7252-7B7C-019401D93539": {
           return [
-            "- Vé cáp treo khứ hồi đi từ Chùa Hang lên đỉnh Vân Sơn Áp dụng cho KHÁCH từ 1m 1m40/Round-trip Cable Car ticket from Hang Pagoda to Van Son Peak for VISITORS 1m 1m40 tall",
-            "Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Vé cáp treo khứ hồi đi từ Chùa Hang lên đỉnh Vân Sơn/ Round-trip Cable Car ticket from Hang Pagoda to Van Son Peak ",
+            "- Áp dụng cho TRẺ EM 1m00-1m40/VISITORS 1m00 - 1m40 tall",
+            "- GIÁ VÉ THAY ĐỔI THEO GIỜ SỬ DỤNG DỊCH VỤ CÁP TREO:/Ticket Prices change according to Cable Car boarding time:",
+            " + Qua cổng soát vé cáp treo: Cả ngày/Check in: All day",
+            " + Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
           ];
         }
 
-        case "422DFF95-2655-EAFE-3B62-019300C9C008": {
-          return [
-            "- Vé cáp treo khứ hồi đi tham quan Chùa Hang Áp dụng cho KHÁCH từ 1m40 trở lên/Round-trip Cable Car ticket to Hang Pagoda for VISITORS over 1m40 tall",
-            "Qua cổng soát vé cáp treo: Sau 17h00/ Check in: After 5:00 pm",
-          ];
-        }
-
+        case "422DFF95-2655-EAFE-3B62-019300C9C008":
         case "1C9C3CD7-80AE-36D8-6D8A-0193053DDB2E": {
           return [
-            "- Vé cáp treo khứ hồi đi tham quan Chùa Hang Áp dụng cho KHÁCH từ 1m40 trở lên/Round-trip Cable Car ticket to Hang Pagoda for VISITORS over 1m40 tall",
-            "Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Vé cáp treo khứ hồi đi tham quan Chùa Hang/Round-trip Cable Car ticket to Hang Pagoda",
+            "- Áp dụng cho KHÁCH trên 1m40/VISITORS over 1m40 tall",
+            "- GIÁ VÉ THAY ĐỔI THEO GIỜ SỬ DỤNG DỊCH VỤ CÁP TREO:/Ticket Prices change according to Cable Car boarding time:",
+            " + Qua cổng soát vé cáp treo: Cả ngày/Check in: All day",
+            " + Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
           ];
         }
 
-        case "B7D3B0F2-D5CD-9191-260A-019300BDE010": {
-          return [
-            "- Vé cáp treo khứ hồi đi tham quan Chùa Hang Áp dụng cho KHÁCH từ 1m 1m40/Round-trip Cable Car ticket to Hang Pagoda for VISITORS 1m 1m40 tall",
-          ];
-        }
-
+        case "B7D3B0F2-D5CD-9191-260A-019300BDE010":
         case "7C5441A7-836A-060F-7021-0193053F7DC1": {
           return [
-            "- Vé cáp treo khứ hồi đi tham quan Chùa Hang Áp dụng cho KHÁCH từ 1m 1m40/Round-trip Cable Car ticket to Hang Pagoda for VISITORS 1m 1m40 tall",
-            "Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Vé cáp treo khứ hồi đi tham quan Chùa Hang/Round-trip Cable Car ticket to Hang Pagoda",
+            "- Áp dụng cho TRẺ EM 1m00-1m40/VISITORS 1m00 - 1m40 tall",
+            "- GIÁ VÉ THAY ĐỔI THEO GIỜ SỬ DỤNG DỊCH VỤ CÁP TREO:/Ticket Prices change according to Cable Car boarding time:",
+            " + Qua cổng soát vé cáp treo: Cả ngày/Check in: All day",
+            " + Qua cổng soát vé cáp treo: Sau 17h00/Check in: After 5:00 pm",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
           ];
         }
 
         case "0E5B5486-840B-FABC-7B09-01930477D84E": {
           return [
-            "- Vé cáp treo 1 CHIỀU đi tham quan Chùa Hang Áp dụng cho KHÁCH từ 1m40 trở lên/ One-way ticket to Hang Pagoda for VISITORS over 1m40 tall",
+            "- Vé cáp treo 1 CHIỀU đi tham quan Chùa Hang/One-way ticket to Hang Pagoda",
+            "- Áp dụng cho KHÁCH trên 1m40/VISITORS over 1m40 tall",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
+          ];
+        }
+
+        case "4DC8EFA1-D8F7-D1CA-23FE-01A2C4CDFA18": {
+          return [
+            "- Vé cáp treo khứ hồi đỉnh Vân Sơn&Chùa Hang cho KHÁCH trên 1m40/Round-trip Cable Car ticket to Hang Pagoda&Van Son Peak for VISITORS over 1m40 tall",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
+          ];
+        }
+
+        case "7697181E-B814-EBED-3656-01A2C4E619C9": {
+          return [
+            "- Vé cáp treo khứ hồi tham quan đỉnh Vân Sơn và Chùa Hang áp dụng cho KHÁCH trên 1m40/Round-trip Cable Car ticket to Hang Pagoda and Van Son Peak for VISITORS over 1m40 tall",
+            "-  Thời gian Qua cổng soát vé cáp treo: SAU 17h00/Cable Car boarding time: AFTER 5:00 P.M",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
+          ];
+        }
+
+        case "7DA1B9E2-5117-BB7E-76E0-01A2C4FE8DD5": {
+          return [
+            "- Vé cáp treo khứ hồi đỉnh Vân Sơn&Chùa Hang áp dụng cho TRẺ EM 1m00-1m40/Round-trip Cable Car ticket to Hang Pagoda&Van Son Peak for  CHILD 1m00 - 1m40 tall",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
+          ];
+        }
+
+        case "F27652BA-94C9-E03D-369F-01A2C4E6215E": {
+          return [
+            "- Vé cáp treo khứ hồi tham quan đỉnh Vân Sơn và Chùa Hang áp dụng cho TRẺ EM 1m00-1m40/Round-trip Cable Car ticket to Hang Pagoda and Van Son Peak for CHILD 1m00-1m40",
+            "-  Thời gian Qua cổng soát vé cáp treo: SAU 17h00/Cable Car boarding time: AFTER 5:00 P.M",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
           ];
         }
 
         case "82C715BF-8704-71F5-6BAD-0193053C9FF4": {
           return [
-            "- Vé cáp treo 1 CHIỀU đi tham quan Chùa Hang Áp dụng cho TRẺ EM 1m00-1m40/One-way ticket to Hang Pagoda for CHILD 1m00 1m40 tall",
+            "- Vé cáp treo 1 CHIỀU đi tham quan Chùa Hang/One-way ticket to Hang Pagoda",
+            "- Áp dụng cho TRẺ EM 1m00-1m40/VISITORS 1m00 - 1m40 tall",
+            "- Giờ vận hành cáp treo xem tại: https://sunworld.vn/operations. Lịch vận hành có thể thay đổi, vui lòng cập nhật thông tin trên website trước khi khởi hành/ Cable car operating hours are available at: https://sunworld.vn/operations. Operating schedules are subject to change. Please check the website for the latest updates before your trip",
           ];
         }
         case "31B18F42-6E43-F020-1401-019AF172076E": {
@@ -1957,33 +2326,65 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
 
         case "C4EB262F-9A62-1678-1F41-019300B8DA2B": {
           return [
-            "- Vé BUFFET TRƯA tại nhà hàng Vân Sơn Áp dụng cho KHÁCH từ 1m40 trở lên/Lunch buffet ticket for VISITORS over 1m40 tall at Van Son Restaurant",
-            "-Thời gian vào nhà hàng /Check in hours:",
-            "+ 10h00-11h30 / 10:00 a.m-11:30 a.m",
+            "- Vé buffet trưa tại nhà hàng Vân Sơn áp dụng cho KHÁCH trên 1m40/Lunch buffet ticket for VISITORS over 1m40 tall at Van Son Restaurant",
+            "- THỜI GIAN VÀO NHÀ HÀNG: 10h00-11h30/RESTAURANT HOURS: 10:00 a.m – 11:30 a.m",
+            " - Quý khách vui lòng vào Nhà hàng đúng khung giờ đã chọn; nếu đến sai giờ, Nhà hàng sẽ sắp xếp theo tình hình thực tế./Please enter the restaurant during your selected time slot; if you arrive at the wrong time, seating will be arranged based on availability",
           ];
         }
 
         case "C8F49EAF-1EF8-3A05-6EF6-019305F1BB72": {
           return [
             "- Vé BUFFET TRƯA tại nhà hàng Vân Sơn Áp dụng cho KHÁCH từ 1m40 trở lên/Lunch buffet ticket for VISITORS over 1m40 tall at Van Son Restaurant",
-            "- Thời gian vào nhà hàng/Check in hours:",
-            "+ 12h30-14h00 / 12:30 p.m-2:00 p.m",
+            "- THỜI GIAN VÀO NHÀ HÀNG: 12h30 -14h/RESTAURANT HOURS: 12:30 p.m – 14:00 p.m",
+            "- Quý khách vui lòng vào Nhà hàng đúng khung giờ đã chọn; nếu đến sai giờ, Nhà hàng sẽ sắp xếp theo tình hình thực tế./Please enter the restaurant during your selected time slot; if you arrive at the wrong time, seating will be arranged based on availability",
           ];
         }
 
         case "40D3C5A0-9DDC-0D2C-23BF-019300BC7E96": {
           return [
             "- Vé BUFFET TRƯA tại nhà hàng Vân Sơn Áp dụng cho TRẺ EM 1m00-1m40/Lunch buffet ticket for CHILDREN 1m00 1m40 tall at Van Son Restaurant",
-            "- Thời gian vào nhà hàng/Check in hours:",
-            "+ 10h00-11h30 / 10:00 a.m-11:30 a.m",
+            "- THỜI GIAN VÀO NHÀ HÀNG: 10h00-11h30/RESTAURANT HOURS: 10:00 a.m – 11:30 a.m",
+            "- Quý khách vui lòng vào Nhà hàng đúng khung giờ đã chọn; nếu đến sai giờ, Nhà hàng sẽ sắp xếp theo tình hình thực tế./Please enter the restaurant during your selected time slot; if you arrive at the wrong time, seating will be arranged based on availability",
+          ];
+        }
+
+        case "0D797E00-BC58-2892-02E4-01A2C4D7C81F": {
+          return [
+            "- Vé cáp treo khứ hồi lên đỉnh Vân Sơn & Buffet trưa tại Nhà hàng Vân Sơn cho KHÁCH trên 1m40/Round-trip Cable Car ticket to Van Son Peak Lunch buffet at Van Son Restaurant for VISITORS over 1m40 tall ",
+            "- THỜI GIAN VÀO NHÀ HÀNG: 10h00-11h30/RESTAURANT HOURS: 10:00 a.m – 11:30 a.m",
+            "- Quý khách vui lòng vào Nhà hàng đúng khung giờ đã chọn; nếu đến sai giờ, Nhà hàng sẽ sắp xếp theo tình hình thực tế./Please enter the restaurant during your selected time slot; if you arrive at the wrong time, seating will be arranged based on availability",
+          ];
+        }
+
+        case "34F163A9-F602-3934-7F25-01A2C4E48A07": {
+          return [
+            "-  Vé cáp treo khứ hồi lên đỉnh Vân Sơn & Buffet trưa tại Nhà hàng Vân Sơn cho KHÁCH trên 1m40/Round-trip Cable Car ticket to Van Son Peak Lunch buffet at Van Son Restaurant for VISITORS over 1m40 tall ",
+            "-  THỜI GIAN VÀO NHÀ HÀNG: 12h30-14h00/RESTAURANT HOURS: 12:30 p.m – 14:00 p.m",
+            "- Quý khách vui lòng vào Nhà hàng đúng khung giờ đã chọn; nếu đến sai giờ, Nhà hàng sẽ sắp xếp theo tình hình thực tế./Please enter the restaurant during your selected time slot; if you arrive at the wrong time, seating will be arranged based on availability",
+          ];
+        }
+
+        case "C1EF301D-7BBF-5A9C-0891-01A2C4E49229": {
+          return [
+            "- Vé cáp treo khứ hồi lên đỉnh Vân Sơn & Buffet trưa tại Nhà hàng Vân Sơn cho TRẺ EM 1m00 - 1m4/Round-trip Cable Car ticket to Van Son Peak Lunch buffet at Van Son Restaurant for CHILD 1m00 - 1m40 tall",
+            "- THỜI GIAN VÀO NHÀ HÀNG: 10h00-11h30/RESTAURANT HOURS: 10:00 a.m – 11:30 a.m",
+            "- Quý khách vui lòng vào Nhà hàng đúng khung giờ đã chọn; nếu đến sai giờ, Nhà hàng sẽ sắp xếp theo tình hình thực tế./Please enter the restaurant during your selected time slot; if you arrive at the wrong time, seating will be arranged based on availability",
+          ];
+        }
+
+        case "D91C0FC8-4F15-BFEE-346D-01A2C4E49A5C": {
+          return [
+            "- Vé cáp treo khứ hồi lên đỉnh Vân Sơn & Buffet trưa tại Nhà hàng Vân Sơn cho TRẺ EM 1m00 - 1m4/Round-trip Cable Car ticket to Van Son Peak Lunch buffet at Van Son Restaurant for CHILD 1m00 - 1m40 tall",
+            "-  THỜI GIAN VÀO NHÀ HÀNG: 12h30-14h00/RESTAURANT HOURS: 12:30 p.m – 14:00 p.m",
+            "- Quý khách vui lòng vào Nhà hàng đúng khung giờ đã chọn; nếu đến sai giờ, Nhà hàng sẽ sắp xếp theo tình hình thực tế./Please enter the restaurant during your selected time slot; if you arrive at the wrong time, seating will be arranged based on availability",
           ];
         }
 
         case "13F7B44B-36B8-7BF7-6F30-019305F1CBEE": {
           return [
             "- Vé BUFFET TRƯA tại nhà hàng Vân Sơn Áp dụng cho TRẺ EM 1m00-1m40/Lunch buffet ticket for CHILDREN 1m00 1m40 tall at Van Son Restaurant",
-            "- Thời gian vào nhà hàng/Check in hours:",
-            "+ 12h30-14h00 / 12:30 a.m-14:0 p.m",
+            "- THỜI GIAN VÀO NHÀ HÀNG: 12h30 - 14h/RESTAURANT HOURS: 12:30 p.m – 14:00 p.m",
+            "- Quý khách vui lòng vào Nhà hàng đúng khung giờ đã chọn; nếu đến sai giờ, Nhà hàng sẽ sắp xếp theo tình hình thực tế./Please enter the restaurant during your selected time slot; if you arrive at the wrong time, seating will be arranged based on availability",
           ];
         }
         case "EEB0F91E-9656-F1B2-15C9-019AF1764965":
@@ -2540,6 +2941,102 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
     }
     case "SWV": {
       switch (productCode) {
+        case "13D6A600-2023-FA56-66F5-01A2C52BFA6D":
+        case "045A5F32-6610-E69B-6D2D-01A2C52BE694": {
+          return [
+            "- Vé áp dụng cho Trẻ em cao từ 1m00-1m40.",
+            "- Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa (12:45-15:00)/ Combo includes: 1 Water Park admission and 1 Lunch Buffet admission (12:45-15:00).",
+            "- Áp dụng cả tuần, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên/Valid all week, excluding public holidays, subject to the ticket validity period and the Park's operating schedule",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
+        case "E40E4DFB-1170-D366-6CB2-01A2C52BD4E6": {
+          return [
+            "- Vé áp dụng cho Trẻ em cao từ 1m00-1m40.",
+            "- Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa (12:45-15:00)/ Combo includes: 1 Water Park admission and 1 Lunch Buffet admission (12:45-15:00).",
+            "- Áp dụng cả tuần, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên/ Valid all week, excluding public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
+        case "BCDD0AFC-81AC-C9B0-3C54-01A2C52BC2FE": {
+          return [
+            "- Vé áp dụng cho Trẻ em cao từ 1m00-1m40.",
+            "- Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa (12:45-15:00)/ Combo includes: 1 Water Park admission and 1 Lunch Buffet admission (12:45-15:00).",
+            "- Áp dụng từ thứ 2 đến thứ 6, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên./Valid Monday to Friday, excluding public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
+        case "368BCEAE-9A98-2BB8-3BB0-01A2C52BB1A3": {
+          return [
+            "- Vé áp dụng cho Trẻ em cao từ 1m00-1m40./Applicable to Children from 1.0m-1.4m tall.",
+            "- Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa./ Combo includes: 1 Water Park admission and 1 Lunch Buffet admission.",
+            "- Áp dụng cả tuần và cả ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên./Valid all week, including public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
+        case "324A919D-9D57-DC9F-7893-01A2C52B9E75": {
+          return [
+            "- Vé áp dụng cho Trẻ em cao từ 1m00-1m40./Applicable to Children from 1.0m-1.4m tall.",
+            "- Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa./ Combo includes: 1 Water Park admission and 1 Lunch Buffet admission.",
+            "- Áp dụng cả tuần, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên./Valid all week, excluding public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
+        case "7EC94F17-517F-6995-3ABA-01A2C52B8D95": {
+          return [
+            "- Vé áp dụng cho Trẻ em cao từ 1m00-1m40/Applicable to Children from 1.0m-1.4m tall.",
+            "- Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa./ Combo includes: 1 Water Park admission and 1 Lunch Buffet admission.",
+            "- Áp dụng cả tuần, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên/Valid all week, excluding public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
+        case "57916481-FA83-5702-39B3-01A2C52B6761": {
+          return [
+            "- Vé áp dụng cho Trẻ em cao từ 1m00-1m40/Applicable to Children from 1.0m-1.4m tall.",
+            "- Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa./ Combo includes: 1 Water Park admission and 1 Lunch Buffet admission.",
+            "- Áp dụng từ thứ 2 đến thứ 6, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên./Valid Monday to Friday, excluding public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
+        case "0876732F-328C-3AA1-6D60-01A2C52BF025":
+        case "2110BFFF-BB66-A029-6CFB-01A2C52BDD8B":
+        case "1A4BC18B-001D-FE52-6C69-01A2C52BCC23": {
+          return [
+            "- Vé áp dụng cho KHÁCH cao trên 1,40m./ Applicable to GUESTS over 1.40m tall.",
+            "- Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa (12:45-15:00)./Combo includes: 1 Water Park admission and 1 Lunch Buffet admission (12:45-15:00).",
+            "- Áp dụng cả tuần, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên/ Valid all week, excluding public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/ Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
+        case "AA30E188-3519-372E-3C0B-01A2C52BBA7A":
+        case "2DD86722-E43F-7E8E-78A1-01A2C52BA931":
+        case "AAA49B5A-3B6B-DB83-3B11-01A2C52B9667":
+        case "73B77FD8-C024-0991-6C0B-01A2C52B847A": {
+          return [
+            "- Vé áp dụng cho KHÁCH cao trên 1,40m./ Applicable to GUESTS over 1.40m tall.",
+            "-  Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa./Combo includes: 1 Water Park admission and 1 Lunch Buffet admission.",
+            "- Áp dụng cả tuần, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên/ Valid all week, excluding public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/ Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
+        case "9738B6D1-1565-83C0-1D09-01A2C51BD52E": {
+          return [
+            "- Vé áp dụng cho KHÁCH cao trên 1,40m/Applicable to GUESTS over 1.40m tall.",
+            "- Combo bao gồm: 01 lượt Công viên nước và 01 lượt Buffet trưa/Combo includes: 1 Water Park admission and 1 Lunch Buffet admission.",
+            "- Áp dụng từ thứ 2 đến thứ 6, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên/ Valid Monday to Friday, excluding public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/ Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+            "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE.",
+          ];
+        }
         case "FF137F34-459A-EBF7-0DD5-019BB5593AB2": {
           return [
             "- Vé BUFFET TRƯA dành cho Khách cao trên 1m40/LUNCH BUFFET TICKET for: for VISITORS over 1m40 tall",
@@ -2567,7 +3064,13 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
             "- Nhà hàng: THE MARKET PLACE/Restaurant: THE MARKET PLACE",
           ];
         }
-
+        case "76BCC526-03B7-1BBD-56CA-019BB53BE2CF":
+        case "FC8AF203-DAD0-A218-2CBC-01A2B811CE76": {
+          return [
+            "- Vé dành cho Trẻ em cao từ 1m00-1m40/Applicable to Children from 1.0m-1.4m tall.",
+            "- Vé được sử dụng tối đa 03 lần, áp dụng cả tuần, trong khoảng thời gian hiệu lực in trên vé và theo lịch hoạt động của Công viên./The ticket can be used up to 03 times on any day of the week, within the validity period printed on the ticket and according to the Park’s operating schedule.",
+          ];
+        }
         case "D6F456B3-4B63-8AF6-33D4-019BB53E45FC": {
           return [
             "- NL_VÉ CVN VŨNG TÀU (CUỐI TUẦN&LỄ) dành cho Khách cao trên 1m40/ADULT–WATER PARK (WEEKEND&HOLIDAYS) for VISITORS over 1m40 tall",
@@ -2575,6 +3078,22 @@ export const getGuideByProductCode = (sideCode: string, productCode: string) => 
           ];
         }
 
+        case "30A535C0-759A-BE07-3A58-019BB5542AEB": {
+          return [
+            "- Vé dành cho Trẻ em cao từ 1m00-1m40/ Applicable to Children from 1.0m-1.4m tall..",
+            "-  Vé được sử dụng 01 lần, áp dụng từ thứ 2 đến thứ 6, không bao gồm ngày Lễ, trong thời hạn hiệu lực ghi trên vé và theo lịch hoạt động của Công viên./Valid for 1 use, Monday to Friday, excluding public holidays, within the ticket validity period and subject to the Park's operating schedule",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/ Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+          ];
+        }
+        case "F54DB99F-B752-3114-4BEB-019BB539D8F4":
+        case "3CD3B208-955F-1BC8-70C1-019BB5317605":
+        case "076ED7E2-C8B3-137F-35D0-01A2B7FEDF27": {
+          return [
+            "- Vé dành cho KHÁCH cao trên 1m40/Applicable to GUESTS over 1.40m tall.",
+            "- Vé được sử dụng 01 lần, áp dụng cả tuần, trừ ngày Lễ, theo thời hạn ghi trên vé và lịch hoạt động của Công viên/ Valid for 1 use, all week, excluding public holidays, subject to the ticket validity period and the Park's operating schedule.",
+            "- Khách sử dụng vé Công viên nước 3 lượt vui lòng đăng ký Face ID tại Phòng Vé trước lần đầu sử dụng/ Guests using the 3-use Water Park ticket must register Face ID at the Ticket Office before first use.",
+          ];
+        }
         case "F826CC4C-894B-14A3-7E14-019BB54001EF": {
           return [
             "- NL_VÉ CVN VŨNG TÀU (TRONG TUẦN) dành cho Khách cao trên 1m40/ADULT–WATER PARK (WEEKDAYS) for VISITORS over 1m40 tall",
